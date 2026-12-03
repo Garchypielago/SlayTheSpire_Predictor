@@ -151,3 +151,70 @@ img.card-img-top {
   box-shadow: 0 0 20px rgba(216, 0, 205, 0.8); /* Halo de luz */
 }
 
+
+/* ---------------------------------------------------------------------------
+   Móvil y tablet vertical (≤ 768 px): los cuatro personajes en 2×2 y la página
+   puede bajar. Por encima de 768 px no cambia nada. Bootstrap se carga después
+   de este archivo: aquí los selectores son más específicos que los suyos.
+   --------------------------------------------------------------------------- */
+@media (max-width: 768px) {
+  html, body {
+    height: auto;
+    overflow: auto;
+  }
+
+  body {
+    min-height: 100vh;
+  }
+
+  .filter {
+    height: auto;
+    min-height: 100vh;
+  }
+
+  div.container {
+    width: 100%;
+    height: auto;
+    padding: 32px 12px 40px;
+  }
+
+  img.logo {
+    width: 220px;
+    max-width: 70%;
+    margin-bottom: 3vh;
+  }
+
+  div h1 {
+    font-size: 30px;
+    padding-bottom: 24px;
+  }
+
+  .container .row.row-cols-4 {
+    width: 100%;
+    max-width: 520px;
+    margin: 0;
+  }
+
+  .container .row.row-cols-4 > .col {
+    width: 50%;
+    padding: 6px;
+    margin-top: 0;
+  }
+
+  .image-button {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    padding: 8px;
+  }
+
+  img.card-img-top {
+    width: 100%;
+    height: 75%;
+    max-height: 75%;
+  }
+
+  .card-title {
+    margin: 8px 0 0;
+  }
+}

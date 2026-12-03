@@ -71,7 +71,7 @@ mazo y la vida; por eso el R² sale tan alto: no es «acierta el 96 % de las vec
 - Las predicciones no son idénticas a las del original (otra versión de scikit-learn, hojas más grandes, fallos
   corregidos); la precisión está medida arriba.
 - Fandom se entera de la IP de quien mira una carta, y si cambia sus direcciones las imágenes dejan de verse.
-- La web original no se adapta al móvil (tampoco lo hacía): en un teléfono se descoloca.
+- La web original no se adaptaba al móvil. Desde el 2026-12-03 sí: hasta 768 px todo va en una columna (solo CSS, con media queries); por encima se ve exactamente igual que antes.
 - Revisar si se cambia scikit-learn o numpy (hay que reentrenar) o si Fandom corta las imágenes.
 
 ### Pendiente de decidir (usuario), antes de hacerla pública

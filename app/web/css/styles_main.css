@@ -400,3 +400,196 @@ img.logo-char {
     opacity: 0;
     animation: easeInOut 0.5s ease-out forwards;
 }
+/* ---------------------------------------------------------------------------
+   Móvil y tablet vertical (≤ 768 px): todo en una columna.
+   Por encima de 768 px no cambia nada. Bootstrap se carga después de este
+   archivo, así que aquí los selectores son más específicos que los suyos.
+   Orden: nombre y vida → Cards Predictor (+ botones y Skip) → Relics Predictor
+   (+ botones y Skip) → mazo → reliquias. «Abandon Run» queda arriba, en el flujo.
+   --------------------------------------------------------------------------- */
+@media (max-width: 768px) {
+    .filter {
+        min-height: 100vh;
+    }
+
+    .filter > .container {
+        padding: 16px 16px 40px !important;
+    }
+
+    .abandon-run {
+        position: static;
+        display: block;
+        margin: 0 0 8px auto;
+        min-height: 44px;
+    }
+
+    /* Las tres columnas de Bootstrap desaparecen como cajas: sus bloques pasan
+       a ser hijos directos de la fila y se ordenan con «order». */
+    .container > .row {
+        flex-direction: column;
+        flex-wrap: nowrap;
+        margin: 0;
+    }
+
+    .container > .row > .col-3,
+    .container > .row > .col-8,
+    .container > .row > .col-1 {
+        display: contents;
+    }
+
+    .character-info { order: 1; margin-bottom: 24px; }
+    .card-group     { order: 2; }
+    .predict-card   { order: 3; }
+    .relic-group    { order: 4; }
+    .predict-relic  { order: 5; }
+    .deck           { order: 6; }
+    .relics         { order: 7; }
+
+    .estatusHP {
+        width: 100%;
+        max-width: 290px;
+    }
+
+    /* Cartas y reliquias a comparar: de dos en dos (la tercera, centrada). */
+    .container .card-group,
+    .container .relic-group {
+        margin: 0;
+        justify-content: center;
+    }
+
+    .container .card-group > .title,
+    .container .relic-group > .title {
+        padding-bottom: 12px;
+    }
+
+    .container .relic-group {
+        padding-top: 24px;
+    }
+
+    .container .card-group > .col-4,
+    .container .relic-group > .col-4 {
+        width: 50%;
+        padding: 0 6px;
+        margin-bottom: 4px;
+    }
+
+    div.placeholdercards {
+        width: 100%;
+        max-width: 260px;
+        height: auto;
+        aspect-ratio: 260 / 320;
+        background-size: 93.7% auto;
+    }
+
+    div.placeholderrelics {
+        height: 96px;
+    }
+
+    .no-relic-image {
+        width: 72px;
+    }
+
+    .relic-image {
+        width: auto;
+        max-height: 88px;
+    }
+
+    .objects input[type=text],
+    .objects .suggestion-container {
+        width: 100%;
+        max-width: 260px;
+    }
+
+    .prediction {
+        font-size: 18px;
+        height: auto;
+        min-height: 27px;
+        margin-bottom: 8px;
+    }
+
+    /* Botones «Choose better» / «Clear» y el Skip, debajo de su sección. */
+    .predict-card,
+    .predict-relic {
+        margin-top: 4px;
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .predict-card button,
+    .predict-relic button {
+        flex: 1 1 0;
+        width: auto;
+        min-height: 44px;
+    }
+
+    .clear {
+        margin-top: 0;
+    }
+
+    #skip-prediction,
+    #relic-skip-prediction {
+        flex-basis: 100%;
+        margin-top: 0;
+        height: auto;
+    }
+
+    #skip-prediction:empty,
+    #relic-skip-prediction:empty {
+        display: none;
+    }
+
+    /* Mazo y reliquias: a todo el ancho y con botones fáciles de pulsar. */
+    .deck,
+    .relics {
+        width: 100%;
+        margin-top: 24px;
+    }
+
+    .custom-list-container {
+        width: 100%;
+    }
+
+    #card-list,
+    #relic-list {
+        height: auto;
+        max-height: 360px;
+    }
+
+    /* Los botones siguen flotando a la derecha (↑ X); la fila crece con ellos. */
+    .custom-list li {
+        display: flow-root;
+        line-height: 36px;
+        padding: 3px 2px;
+    }
+
+    li.card-item button,
+    li.relic-item button {
+        height: 36px;
+        min-width: 36px;
+        border-radius: 18px;
+    }
+
+    .search-section {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .search-section input[type=text] {
+        flex: 1 1 160px;
+        margin: 0;
+    }
+
+    button#add-card,
+    button#add-relic {
+        min-height: 40px;
+        margin-left: 0;
+    }
+
+    /* 16 px en los campos: así el iPhone no hace zoom al escribir. */
+    input {
+        font-size: 16px;
+    }
+}
