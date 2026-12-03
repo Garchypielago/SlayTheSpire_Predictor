@@ -6,7 +6,7 @@ Demo pública del proyecto del bootcamp (lee también `~/CLAUDE.md` y `~/Repos/h
 - Tests: `make test` antes de cada commit. Pruebas: `make publicar-test` → `spire.test.alejandrogs.dev` (luego `make parar-test`).
 - Producción: `make publicar` → contenedor `spire` (bajo demanda, Sablier) → `https://spire.alejandrogs.dev` (público; la
   CSP la pone Caddy, bloque `http://spire…` del Caddyfile: si cambias la de `main.py`, cambia también esa).
-- **Nada se pide fuera** mientras funciona (ADR-0002): ni dominios ajenos en `app/web` ni en la CSP. Imágenes en
+- **Nada se pide fuera** mientras funciona (ADR-0002), y el contenedor ni puede (red `spire-interna`, sin salida): ni dominios ajenos en `app/web` ni en la CSP. Imágenes en
   `/srv/docker/spire/imagenes` (`docs/imagenes.md`).
 - **Nunca push** sin que el usuario lo pida (el `origin` es su GitHub público).
 - CSP estricta: nada de `<script>`, `style=""` ni `on…=` en el HTML (lo vigila `tests/test_web.py`).

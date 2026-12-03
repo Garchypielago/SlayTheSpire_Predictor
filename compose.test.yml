@@ -21,8 +21,9 @@ services:
     mem_limit: 1g        # usa ~750 MB con los 4 modelos de hojas de 5 (medido 2026-12-03)
     cpus: "1"
     pids_limit: 64
-    networks: [web]
+    # Solo la red interna (sin salida a internet): Caddy la alcanza, ella no puede llamar a nadie (ADR-0002).
+    networks: [spire-interna]
 
 networks:
-  web:
+  spire-interna:   # la crea homelab-ops/stack (junto a Caddy)
     external: true

@@ -44,6 +44,12 @@ Al día siguiente de publicarla, el usuario pidió tres cambios:
 
    Se apaga tras 30 minutos sin peticiones.
 
+4. **Sin salida a internet** (2026-12-04, a petición del usuario). `spire` solo está en la red `spire-interna`
+   (`internal: true`, la define `homelab-ops/stack` junto a Caddy). Caddy la alcanza, pero ella no tiene puerta de
+   enlace: aunque alguien encontrase un fallo, no podría «llamar a casa». Comprobado: las peticiones a
+   `example.com`, `github.com` y `1.1.1.1` desde el contenedor fallan. Construir la imagen sí sale a internet (para
+   bajar las partidas), porque la construcción no usa esa red.
+
 ## Alternativas descartadas
 
 - **Hotlink a wiki.gg**: es lo mismo que con Fandom, porque cada visitante avisa a un tercero.

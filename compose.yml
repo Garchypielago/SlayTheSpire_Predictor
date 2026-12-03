@@ -24,8 +24,9 @@ services:
     pids_limit: 64
     logging:
       options: { max-size: "5m", max-file: "2" }
-    networks: [web]
+    # Solo la red interna (sin salida a internet): Caddy la alcanza, ella no puede llamar a nadie (ADR-0002).
+    networks: [spire-interna]
 
 networks:
-  web:
+  spire-interna:   # la crea homelab-ops/stack (junto a Caddy)
     external: true

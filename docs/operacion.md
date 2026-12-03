@@ -8,6 +8,7 @@
 | Producción | `https://spire.alejandrogs.dev` (público) → contenedor `spire` (`compose.yml`), **bajo demanda** (Sablier) |
 | Pruebas | `https://spire.test.alejandrogs.dev` (solo VPN y casa) → contenedor `test-spire` (`compose.test.yml`), apagado si no se usa |
 | Modelos | **dentro de la imagen** (`/modelos`), entrenados al construirla (ADR-0002). Una sola copia en disco para pruebas y producción |
+| Red | solo `spire-interna` (sin salida a internet; la crea `homelab-ops/stack` con Caddy). Si falta: `docker compose … up -d caddy` en el stack |
 | Imágenes de cartas y reliquias | `/srv/docker/spire/imagenes` (unos pocos MB; `docs/imagenes.md`), montada en solo lectura en los dos |
 
 Ya no existen `/srv/docker/spire/modelos`, `/srv/docker/test/spire/modelos` ni `~/.cache/spire`.
