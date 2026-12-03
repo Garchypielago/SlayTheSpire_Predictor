@@ -1,0 +1,1137 @@
+[
+{
+"cards": [
+"Strike_R",
+"Strike_R",
+"Strike_R",
+"Strike_R",
+"Strike_R",
+"Defend_R",
+"Defend_R",
+"Defend_R",
+"Defend_R",
+"Bash",
+"Inflame+1"
+],
+"relics": [
+"Burning Blood",
+"Vajra"
+],
+"max_hp": 80,
+"entering_hp": 70,
+"character": "IRONCLAD",
+"ascension": 0,
+"enemies": "Jaw Worm",
+"potion_used": false,
+"floor": 5,
+"damage_taken": 5
+},
+{
+"cards": [
+"Strike_R",
+"Strike_R",
+"Strike_R",
+"Strike_R",
+"Strike_R",
+"Defend_R",
+"Defend_R",
+"Defend_R",
+"Defend_R",
+"Bash",
+"Anger"
+],
+"relics": [
+"Burning Blood"
+],
+"max_hp": 80,
+"entering_hp": 70,
+"character": "IRONCLAD",
+"ascension": 1,
+"enemies": "Jaw Worm",
+"potion_used": false,
+"floor": 9,
+"damage_taken": 5
+},
+{
+"cards": [
+"Strike_R",
+"Strike_R",
+"Strike_R",
+"Strike_R",
+"Strike_R",
+"Defend_R",
+"Defend_R",
+"Defend_R",
+"Defend_R",
+"Bash",
+"Inflame+1"
+],
+"relics": [
+"Burning Blood"
+],
+"max_hp": 80,
+"entering_hp": 70,
+"character": "IRONCLAD",
+"ascension": 2,
+"enemies": "Jaw Worm",
+"potion_used": false,
+"floor": 13,
+"damage_taken": 5
+},
+{
+"cards": [
+"Strike_R",
+"Strike_R",
+"Strike_R",
+"Strike_R",
+"Strike_R",
+"Defend_R",
+"Defend_R",
+"Defend_R",
+"Defend_R",
+"Bash",
+"Anger"
+],
+"relics": [
+"Burning Blood",
+"Vajra"
+],
+"max_hp": 80,
+"entering_hp": 70,
+"character": "IRONCLAD",
+"ascension": 3,
+"enemies": "Jaw Worm",
+"potion_used": false,
+"floor": 17,
+"damage_taken": 5
+},
+{
+"cards": [
+"Strike_R",
+"Strike_R",
+"Strike_R",
+"Strike_R",
+"Strike_R",
+"Defend_R",
+"Defend_R",
+"Defend_R",
+"Defend_R",
+"Bash",
+"Inflame+1"
+],
+"relics": [
+"Burning Blood"
+],
+"max_hp": 80,
+"entering_hp": 70,
+"character": "IRONCLAD",
+"ascension": 4,
+"enemies": "Jaw Worm",
+"potion_used": false,
+"floor": 21,
+"damage_taken": 5
+},
+{
+"cards": [
+"Strike_R",
+"Strike_R",
+"Strike_R",
+"Strike_R",
+"Strike_R",
+"Defend_R",
+"Defend_R",
+"Defend_R",
+"Defend_R",
+"Bash",
+"Anger"
+],
+"relics": [
+"Burning Blood"
+],
+"max_hp": 80,
+"entering_hp": 70,
+"character": "IRONCLAD",
+"ascension": 5,
+"enemies": "Jaw Worm",
+"potion_used": false,
+"floor": 25,
+"damage_taken": 5
+},
+{
+"cards": [
+"Strike_R",
+"Strike_R",
+"Strike_R",
+"Strike_R",
+"Strike_R",
+"Defend_R",
+"Defend_R",
+"Defend_R",
+"Defend_R",
+"Bash",
+"Inflame+1"
+],
+"relics": [
+"Burning Blood",
+"Vajra"
+],
+"max_hp": 80,
+"entering_hp": 70,
+"character": "IRONCLAD",
+"ascension": 6,
+"enemies": "Jaw Worm",
+"potion_used": false,
+"floor": 29,
+"damage_taken": 5
+},
+{
+"cards": [
+"Strike_R",
+"Strike_R",
+"Strike_R",
+"Strike_R",
+"Strike_R",
+"Defend_R",
+"Defend_R",
+"Defend_R",
+"Defend_R",
+"Bash",
+"Anger"
+],
+"relics": [
+"Burning Blood"
+],
+"max_hp": 80,
+"entering_hp": 70,
+"character": "IRONCLAD",
+"ascension": 7,
+"enemies": "Jaw Worm",
+"potion_used": false,
+"floor": 33,
+"damage_taken": 5
+},
+{
+"cards": [
+"Strike_R",
+"Strike_R",
+"Strike_R",
+"Strike_R",
+"Strike_R",
+"Defend_R",
+"Defend_R",
+"Defend_R",
+"Defend_R",
+"Bash",
+"Inflame+1"
+],
+"relics": [
+"Burning Blood"
+],
+"max_hp": 80,
+"entering_hp": 70,
+"character": "IRONCLAD",
+"ascension": 8,
+"enemies": "Jaw Worm",
+"potion_used": false,
+"floor": 37,
+"damage_taken": 5
+},
+{
+"cards": [
+"Strike_R",
+"Strike_R",
+"Strike_R",
+"Strike_R",
+"Strike_R",
+"Defend_R",
+"Defend_R",
+"Defend_R",
+"Defend_R",
+"Bash",
+"Anger"
+],
+"relics": [
+"Burning Blood",
+"Vajra"
+],
+"max_hp": 80,
+"entering_hp": 70,
+"character": "IRONCLAD",
+"ascension": 9,
+"enemies": "Jaw Worm",
+"potion_used": false,
+"floor": 41,
+"damage_taken": 5
+},
+{
+"cards": [
+"Strike_R",
+"Strike_R",
+"Strike_R",
+"Strike_R",
+"Strike_R",
+"Defend_R",
+"Defend_R",
+"Defend_R",
+"Defend_R",
+"Bash",
+"Inflame+1"
+],
+"relics": [
+"Burning Blood"
+],
+"max_hp": 80,
+"entering_hp": 70,
+"character": "IRONCLAD",
+"ascension": 10,
+"enemies": "Jaw Worm",
+"potion_used": false,
+"floor": 45,
+"damage_taken": 5
+},
+{
+"cards": [
+"Strike_R",
+"Strike_R",
+"Strike_R",
+"Strike_R",
+"Strike_R",
+"Defend_R",
+"Defend_R",
+"Defend_R",
+"Defend_R",
+"Bash",
+"Anger"
+],
+"relics": [
+"Burning Blood"
+],
+"max_hp": 80,
+"entering_hp": 70,
+"character": "IRONCLAD",
+"ascension": 11,
+"enemies": "Jaw Worm",
+"potion_used": false,
+"floor": 49,
+"damage_taken": 5
+},
+{
+"cards": [
+"Strike_R",
+"Blade Dance"
+],
+"relics": [
+"Burning Blood"
+],
+"max_hp": 80,
+"entering_hp": 70,
+"character": "IRONCLAD",
+"ascension": 20,
+"enemies": "Jaw Worm",
+"potion_used": false,
+"floor": 56,
+"damage_taken": 5
+},
+{
+"cards": [
+"Strike_R",
+"Bash"
+],
+"relics": [
+"Burning Blood"
+],
+"max_hp": 80,
+"entering_hp": 70,
+"character": "IRONCLAD",
+"ascension": 20,
+"enemies": "Jaw Worm",
+"potion_used": false,
+"floor": 56,
+"damage_taken": 5
+},
+{
+"cards": [
+"Strike_P",
+"Strike_P",
+"Strike_P",
+"Strike_P",
+"Defend_P",
+"Defend_P",
+"Defend_P",
+"Defend_P",
+"Eruption",
+"Vigilance"
+],
+"relics": [
+"PureWater"
+],
+"max_hp": 72,
+"entering_hp": 60,
+"character": "WATCHER",
+"ascension": 0,
+"enemies": "Jaw Worm",
+"potion_used": false,
+"floor": 3,
+"damage_taken": 5
+},
+{
+"cards": [
+"Strike_P",
+"Strike_P",
+"Strike_P",
+"Strike_P",
+"Defend_P",
+"Defend_P",
+"Defend_P",
+"Defend_P",
+"Eruption",
+"Vigilance",
+"Tantrum"
+],
+"relics": [
+"PureWater"
+],
+"max_hp": 72,
+"entering_hp": 60,
+"character": "WATCHER",
+"ascension": 1,
+"enemies": "Jaw Worm",
+"potion_used": false,
+"floor": 8,
+"damage_taken": 5
+},
+{
+"cards": [
+"Strike_P",
+"Strike_P",
+"Strike_P",
+"Strike_P",
+"Defend_P",
+"Defend_P",
+"Defend_P",
+"Defend_P",
+"Eruption",
+"Vigilance"
+],
+"relics": [
+"PureWater"
+],
+"max_hp": 72,
+"entering_hp": 60,
+"character": "WATCHER",
+"ascension": 2,
+"enemies": "Jaw Worm",
+"potion_used": false,
+"floor": 13,
+"damage_taken": 5
+},
+{
+"cards": [
+"Strike_P",
+"Strike_P",
+"Strike_P",
+"Strike_P",
+"Defend_P",
+"Defend_P",
+"Defend_P",
+"Defend_P",
+"Eruption",
+"Vigilance",
+"Tantrum"
+],
+"relics": [
+"PureWater"
+],
+"max_hp": 72,
+"entering_hp": 60,
+"character": "WATCHER",
+"ascension": 3,
+"enemies": "Jaw Worm",
+"potion_used": false,
+"floor": 18,
+"damage_taken": 5
+},
+{
+"cards": [
+"Strike_P",
+"Strike_P",
+"Strike_P",
+"Strike_P",
+"Defend_P",
+"Defend_P",
+"Defend_P",
+"Defend_P",
+"Eruption",
+"Vigilance"
+],
+"relics": [
+"PureWater"
+],
+"max_hp": 72,
+"entering_hp": 60,
+"character": "WATCHER",
+"ascension": 4,
+"enemies": "Jaw Worm",
+"potion_used": false,
+"floor": 23,
+"damage_taken": 5
+},
+{
+"cards": [
+"Strike_P",
+"Strike_P",
+"Strike_P",
+"Strike_P",
+"Defend_P",
+"Defend_P",
+"Defend_P",
+"Defend_P",
+"Eruption",
+"Vigilance",
+"Tantrum"
+],
+"relics": [
+"PureWater"
+],
+"max_hp": 72,
+"entering_hp": 60,
+"character": "WATCHER",
+"ascension": 5,
+"enemies": "Jaw Worm",
+"potion_used": false,
+"floor": 28,
+"damage_taken": 5
+},
+{
+"cards": [
+"Strike_P",
+"Strike_P",
+"Strike_P",
+"Strike_P",
+"Defend_P",
+"Defend_P",
+"Defend_P",
+"Defend_P",
+"Eruption",
+"Vigilance"
+],
+"relics": [
+"PureWater"
+],
+"max_hp": 72,
+"entering_hp": 60,
+"character": "WATCHER",
+"ascension": 6,
+"enemies": "Jaw Worm",
+"potion_used": false,
+"floor": 33,
+"damage_taken": 5
+},
+{
+"cards": [
+"Strike_P",
+"Strike_P",
+"Strike_P",
+"Strike_P",
+"Defend_P",
+"Defend_P",
+"Defend_P",
+"Defend_P",
+"Eruption",
+"Vigilance",
+"Tantrum"
+],
+"relics": [
+"PureWater"
+],
+"max_hp": 72,
+"entering_hp": 60,
+"character": "WATCHER",
+"ascension": 7,
+"enemies": "Jaw Worm",
+"potion_used": false,
+"floor": 38,
+"damage_taken": 5
+},
+{
+"cards": [
+"Strike_P",
+"Strike_P",
+"Strike_P",
+"Strike_P",
+"Defend_P",
+"Defend_P",
+"Defend_P",
+"Defend_P",
+"Eruption",
+"Vigilance"
+],
+"relics": [
+"PureWater"
+],
+"max_hp": 72,
+"entering_hp": 60,
+"character": "WATCHER",
+"ascension": 8,
+"enemies": "Jaw Worm",
+"potion_used": false,
+"floor": 43,
+"damage_taken": 5
+},
+{
+"cards": [
+"Strike_P",
+"Strike_P",
+"Strike_P",
+"Strike_P",
+"Defend_P",
+"Defend_P",
+"Defend_P",
+"Defend_P",
+"Eruption",
+"Vigilance",
+"Tantrum"
+],
+"relics": [
+"PureWater"
+],
+"max_hp": 72,
+"entering_hp": 60,
+"character": "WATCHER",
+"ascension": 9,
+"enemies": "Jaw Worm",
+"potion_used": false,
+"floor": 48,
+"damage_taken": 5
+},
+{
+"cards": [
+"Strike_G",
+"Strike_G",
+"Strike_G",
+"Strike_G",
+"Strike_G",
+"Defend_G",
+"Defend_G",
+"Defend_G",
+"Defend_G",
+"Defend_G",
+"Neutralize",
+"Survivor"
+],
+"relics": [
+"Ring of the Snake"
+],
+"max_hp": 70,
+"entering_hp": 55,
+"character": "THE_SILENT",
+"ascension": 0,
+"enemies": "Jaw Worm",
+"potion_used": false,
+"floor": 4,
+"damage_taken": 5
+},
+{
+"cards": [
+"Strike_G",
+"Strike_G",
+"Strike_G",
+"Strike_G",
+"Strike_G",
+"Defend_G",
+"Defend_G",
+"Defend_G",
+"Defend_G",
+"Defend_G",
+"Neutralize",
+"Survivor",
+"Blade Dance"
+],
+"relics": [
+"Ring of the Snake"
+],
+"max_hp": 70,
+"entering_hp": 55,
+"character": "THE_SILENT",
+"ascension": 1,
+"enemies": "Jaw Worm",
+"potion_used": false,
+"floor": 9,
+"damage_taken": 5
+},
+{
+"cards": [
+"Strike_G",
+"Strike_G",
+"Strike_G",
+"Strike_G",
+"Strike_G",
+"Defend_G",
+"Defend_G",
+"Defend_G",
+"Defend_G",
+"Defend_G",
+"Neutralize",
+"Survivor"
+],
+"relics": [
+"Ring of the Snake"
+],
+"max_hp": 70,
+"entering_hp": 55,
+"character": "THE_SILENT",
+"ascension": 2,
+"enemies": "Jaw Worm",
+"potion_used": false,
+"floor": 14,
+"damage_taken": 5
+},
+{
+"cards": [
+"Strike_G",
+"Strike_G",
+"Strike_G",
+"Strike_G",
+"Strike_G",
+"Defend_G",
+"Defend_G",
+"Defend_G",
+"Defend_G",
+"Defend_G",
+"Neutralize",
+"Survivor",
+"Blade Dance"
+],
+"relics": [
+"Ring of the Snake"
+],
+"max_hp": 70,
+"entering_hp": 55,
+"character": "THE_SILENT",
+"ascension": 3,
+"enemies": "Jaw Worm",
+"potion_used": false,
+"floor": 19,
+"damage_taken": 5
+},
+{
+"cards": [
+"Strike_G",
+"Strike_G",
+"Strike_G",
+"Strike_G",
+"Strike_G",
+"Defend_G",
+"Defend_G",
+"Defend_G",
+"Defend_G",
+"Defend_G",
+"Neutralize",
+"Survivor"
+],
+"relics": [
+"Ring of the Snake"
+],
+"max_hp": 70,
+"entering_hp": 55,
+"character": "THE_SILENT",
+"ascension": 4,
+"enemies": "Jaw Worm",
+"potion_used": false,
+"floor": 24,
+"damage_taken": 5
+},
+{
+"cards": [
+"Strike_G",
+"Strike_G",
+"Strike_G",
+"Strike_G",
+"Strike_G",
+"Defend_G",
+"Defend_G",
+"Defend_G",
+"Defend_G",
+"Defend_G",
+"Neutralize",
+"Survivor",
+"Blade Dance"
+],
+"relics": [
+"Ring of the Snake"
+],
+"max_hp": 70,
+"entering_hp": 55,
+"character": "THE_SILENT",
+"ascension": 5,
+"enemies": "Jaw Worm",
+"potion_used": false,
+"floor": 29,
+"damage_taken": 5
+},
+{
+"cards": [
+"Strike_G",
+"Strike_G",
+"Strike_G",
+"Strike_G",
+"Strike_G",
+"Defend_G",
+"Defend_G",
+"Defend_G",
+"Defend_G",
+"Defend_G",
+"Neutralize",
+"Survivor"
+],
+"relics": [
+"Ring of the Snake"
+],
+"max_hp": 70,
+"entering_hp": 55,
+"character": "THE_SILENT",
+"ascension": 6,
+"enemies": "Jaw Worm",
+"potion_used": false,
+"floor": 34,
+"damage_taken": 5
+},
+{
+"cards": [
+"Strike_G",
+"Strike_G",
+"Strike_G",
+"Strike_G",
+"Strike_G",
+"Defend_G",
+"Defend_G",
+"Defend_G",
+"Defend_G",
+"Defend_G",
+"Neutralize",
+"Survivor",
+"Blade Dance"
+],
+"relics": [
+"Ring of the Snake"
+],
+"max_hp": 70,
+"entering_hp": 55,
+"character": "THE_SILENT",
+"ascension": 7,
+"enemies": "Jaw Worm",
+"potion_used": false,
+"floor": 39,
+"damage_taken": 5
+},
+{
+"cards": [
+"Strike_G",
+"Strike_G",
+"Strike_G",
+"Strike_G",
+"Strike_G",
+"Defend_G",
+"Defend_G",
+"Defend_G",
+"Defend_G",
+"Defend_G",
+"Neutralize",
+"Survivor"
+],
+"relics": [
+"Ring of the Snake"
+],
+"max_hp": 70,
+"entering_hp": 55,
+"character": "THE_SILENT",
+"ascension": 8,
+"enemies": "Jaw Worm",
+"potion_used": false,
+"floor": 44,
+"damage_taken": 5
+},
+{
+"cards": [
+"Strike_G",
+"Strike_G",
+"Strike_G",
+"Strike_G",
+"Strike_G",
+"Defend_G",
+"Defend_G",
+"Defend_G",
+"Defend_G",
+"Defend_G",
+"Neutralize",
+"Survivor",
+"Blade Dance"
+],
+"relics": [
+"Ring of the Snake"
+],
+"max_hp": 70,
+"entering_hp": 55,
+"character": "THE_SILENT",
+"ascension": 9,
+"enemies": "Jaw Worm",
+"potion_used": false,
+"floor": 49,
+"damage_taken": 5
+},
+{
+"cards": [
+"Strike_B",
+"Strike_B",
+"Strike_B",
+"Strike_B",
+"Defend_B",
+"Defend_B",
+"Defend_B",
+"Defend_B",
+"Zap",
+"Dualcast"
+],
+"relics": [
+"Cracked Core"
+],
+"max_hp": 75,
+"entering_hp": 65,
+"character": "DEFECT",
+"ascension": 0,
+"enemies": "Jaw Worm",
+"potion_used": false,
+"floor": 6,
+"damage_taken": 5
+},
+{
+"cards": [
+"Strike_B",
+"Strike_B",
+"Strike_B",
+"Strike_B",
+"Defend_B",
+"Defend_B",
+"Defend_B",
+"Defend_B",
+"Zap",
+"Dualcast",
+"Coolheaded"
+],
+"relics": [
+"Cracked Core"
+],
+"max_hp": 75,
+"entering_hp": 65,
+"character": "DEFECT",
+"ascension": 1,
+"enemies": "Jaw Worm",
+"potion_used": false,
+"floor": 10,
+"damage_taken": 5
+},
+{
+"cards": [
+"Strike_B",
+"Strike_B",
+"Strike_B",
+"Strike_B",
+"Defend_B",
+"Defend_B",
+"Defend_B",
+"Defend_B",
+"Zap",
+"Dualcast"
+],
+"relics": [
+"Cracked Core"
+],
+"max_hp": 75,
+"entering_hp": 65,
+"character": "DEFECT",
+"ascension": 2,
+"enemies": "Jaw Worm",
+"potion_used": false,
+"floor": 14,
+"damage_taken": 5
+},
+{
+"cards": [
+"Strike_B",
+"Strike_B",
+"Strike_B",
+"Strike_B",
+"Defend_B",
+"Defend_B",
+"Defend_B",
+"Defend_B",
+"Zap",
+"Dualcast",
+"Coolheaded"
+],
+"relics": [
+"Cracked Core"
+],
+"max_hp": 75,
+"entering_hp": 65,
+"character": "DEFECT",
+"ascension": 3,
+"enemies": "Jaw Worm",
+"potion_used": false,
+"floor": 18,
+"damage_taken": 5
+},
+{
+"cards": [
+"Strike_B",
+"Strike_B",
+"Strike_B",
+"Strike_B",
+"Defend_B",
+"Defend_B",
+"Defend_B",
+"Defend_B",
+"Zap",
+"Dualcast"
+],
+"relics": [
+"Cracked Core"
+],
+"max_hp": 75,
+"entering_hp": 65,
+"character": "DEFECT",
+"ascension": 4,
+"enemies": "Jaw Worm",
+"potion_used": false,
+"floor": 22,
+"damage_taken": 5
+},
+{
+"cards": [
+"Strike_B",
+"Strike_B",
+"Strike_B",
+"Strike_B",
+"Defend_B",
+"Defend_B",
+"Defend_B",
+"Defend_B",
+"Zap",
+"Dualcast",
+"Coolheaded"
+],
+"relics": [
+"Cracked Core"
+],
+"max_hp": 75,
+"entering_hp": 65,
+"character": "DEFECT",
+"ascension": 5,
+"enemies": "Jaw Worm",
+"potion_used": false,
+"floor": 26,
+"damage_taken": 5
+},
+{
+"cards": [
+"Strike_B",
+"Strike_B",
+"Strike_B",
+"Strike_B",
+"Defend_B",
+"Defend_B",
+"Defend_B",
+"Defend_B",
+"Zap",
+"Dualcast"
+],
+"relics": [
+"Cracked Core"
+],
+"max_hp": 75,
+"entering_hp": 65,
+"character": "DEFECT",
+"ascension": 6,
+"enemies": "Jaw Worm",
+"potion_used": false,
+"floor": 30,
+"damage_taken": 5
+},
+{
+"cards": [
+"Strike_B",
+"Strike_B",
+"Strike_B",
+"Strike_B",
+"Defend_B",
+"Defend_B",
+"Defend_B",
+"Defend_B",
+"Zap",
+"Dualcast",
+"Coolheaded"
+],
+"relics": [
+"Cracked Core"
+],
+"max_hp": 75,
+"entering_hp": 65,
+"character": "DEFECT",
+"ascension": 7,
+"enemies": "Jaw Worm",
+"potion_used": false,
+"floor": 34,
+"damage_taken": 5
+},
+{
+"cards": [
+"Strike_B",
+"Strike_B",
+"Strike_B",
+"Strike_B",
+"Defend_B",
+"Defend_B",
+"Defend_B",
+"Defend_B",
+"Zap",
+"Dualcast"
+],
+"relics": [
+"Cracked Core"
+],
+"max_hp": 75,
+"entering_hp": 65,
+"character": "DEFECT",
+"ascension": 8,
+"enemies": "Jaw Worm",
+"potion_used": false,
+"floor": 38,
+"damage_taken": 5
+},
+{
+"cards": [
+"Strike_B",
+"Strike_B",
+"Strike_B",
+"Strike_B",
+"Defend_B",
+"Defend_B",
+"Defend_B",
+"Defend_B",
+"Zap",
+"Dualcast",
+"Coolheaded"
+],
+"relics": [
+"Cracked Core"
+],
+"max_hp": 75,
+"entering_hp": 65,
+"character": "DEFECT",
+"ascension": 9,
+"enemies": "Jaw Worm",
+"potion_used": false,
+"floor": 42,
+"damage_taken": 5
+}
+]
