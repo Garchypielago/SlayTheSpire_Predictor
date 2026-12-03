@@ -48,6 +48,11 @@ MB = archivo joblib comprimido de ese modelo. 100 árboles, `random_state=42`, c
 Regla fijada en el plan antes de medir: el menor tamaño que no pierda más de 0,02 de R² frente al original → **5**
 (pierde 0,016). Con hojas de 1, solo Ironclad pide más de 1 GB de memoria más al cargarse. Con hojas de 10, los cuatro
 modelos juntos ocupan 97 MB en disco y el contenedor se queda en 519 MB de memoria (pico medido en su cgroup).
+Entrenados los cuatro con hojas de 5 (en el contenedor, `metricas.json`): R² Ironclad 0,959 · Silent 0,970 ·
+Defect 0,967 · Watcher 0,960; 185 MB en disco. **Memoria del contenedor: 747 MB** (memoria propia, sin caché de archivos,
+leída de su cgroup), así que su límite pasa de 768 MB a 1 GB. Si se prefiere gastar menos (p. ej. siempre encendida),
+las hojas de 10 dejan el contenedor en ~520 MB a cambio de 0,015 de R²: `make entrenar-test` con `--min-samples-leaf 10`.
+
 El objetivo (`level_asc_floor` = ascensión × 100 + piso en 0–100) depende mucho de la ascensión, que se deduce del
 mazo y la vida; por eso el R² sale tan alto: no es «acierta el 96 % de las veces». La web lo divide entre 21 («GWI»).
 

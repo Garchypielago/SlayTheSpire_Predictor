@@ -14,7 +14,8 @@ imagen-test:
 # El contenedor de entrenamiento es de usar y tirar (--rm).
 entrenar-test: imagen-test
 	mkdir -p $(CRUDOS) $(MODELOS)
-	docker run --rm --user $$(id -u):$$(id -g) -v $(CRUDOS):/crudos -v $(MODELOS):/modelos \
+	docker run --rm --no-healthcheck --name spire-entrenar --user $$(id -u):$$(id -g) \
+	  -v $(CRUDOS):/crudos -v $(MODELOS):/modelos \
 	  --entrypoint python spire:test -m spire.entrenar --crudos /crudos --modelos /modelos
 
 publicar-test: imagen-test

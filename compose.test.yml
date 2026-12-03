@@ -19,7 +19,7 @@ services:
     tmpfs: ["/tmp:size=16m"]
     cap_drop: [ALL]
     security_opt: ["no-new-privileges:true"]
-    mem_limit: 768m
+    mem_limit: 1g        # usa ~750 MB con los 4 modelos de hojas de 5 (medido 2026-12-03, ADR-0001)
     cpus: "1"
     pids_limit: 64
     networks: [web]
