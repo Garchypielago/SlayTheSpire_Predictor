@@ -1,0 +1,27 @@
+# Producción: https://spire.alejandrogs.dev (público, por el túnel de Cloudflare → Caddy → spire:8000).
+# Bloque de Caddy: `http://spire.alejandrogs.dev` en /srv/docker/caddy/Caddyfile (CSP con nonce, 32 KB y 30
+# predicciones por minuto e IP). Siempre encendida (decisión 2026-12-03, ADR-0001).
+# Modelos en /srv/docker/spire/modelos (de garchy, 644; ~185 MB). Desplegar: make publicar. Reentrenar: docs/operacion.md.
+name: spire
+services:
+  spire:
+    build: ./app
+    image: spire:local
+    container_name: spire
+    restart: unless-stopped
+    volumes:
+      - /srv/docker/spire/modelos:/modelos:ro
+    read_only: true
+    tmpfs: ["/tmp:size=16m"]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 1g        # usa ~750 MB con los 4 modelos (medido 2026-12-03)
+    cpus: "1"
+    pids_limit: 64
+    logging:
+      options: { max-size: "5m", max-file: "2" }
+    networks: [web]
+
+networks:
+  web:
+    external: true

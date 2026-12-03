@@ -1,6 +1,6 @@
 # ADR-0001 · Migrar el predictor al servidor como una sola app con su modelo reentrenado aquí
 
-- **Estado**: aceptada para pruebas (2026-12-03); lo público espera al usuario (preguntas al final)
+- **Estado**: aceptada; publicada en `https://spire.alejandrogs.dev` el 2026-12-03
 - **Fecha**: 2026-12-03
 - **Relacionado**: `docs/plan-migracion.md`, `homelab-ops/estandar/apps.md`
 
@@ -74,10 +74,26 @@ mazo y la vida; por eso el R² sale tan alto: no es «acierta el 96 % de las vec
 - La web original no se adaptaba al móvil. Desde el 2026-12-03 sí: hasta 768 px todo va en una columna (solo CSS, con media queries); por encima se ve exactamente igual que antes.
 - Revisar si se cambia scikit-learn o numpy (hay que reentrenar) o si Fandom corta las imágenes.
 
-### Pendiente de decidir (usuario), antes de hacerla pública
+### Decisiones para publicarla (2026-12-03)
 
-1. ¿Aspecto del juego y solo inglés (excepción a la sección 5 del estándar) o estilo del portfolio y dos idiomas?
-2. Imágenes: ¿Fandom desde el navegador, o bajarlas a mano una vez y servirlas desde aquí?
-3. ¿Dormir con Sablier (la primera visita espera a que carguen los modelos) o siempre encendida?
-4. ¿Que la encuentren los buscadores?
-5. ¿Adaptarla al móvil? (mucha gente abrirá el enlace de LinkedIn en el teléfono)
+El usuario pidió que las tomara Claude («adelante, hazlas»). Se puede cambiar cualquiera:
+
+1. **Aspecto del juego y solo inglés**, como el proyecto original (excepción a la sección 5 del estándar: lo público
+   va con el estilo del portfolio y en dos idiomas). Es la demo de un proyecto ya presentado; se enseña tal cual.
+2. **Imágenes desde Fandom en el navegador**, sin `Referer`. El servidor no puede bajarlas y hacerlo a mano son ~480.
+3. **Siempre encendida** (sin Sablier): la primera visita desde LinkedIn no espera a que carguen ~750 MB de modelos.
+   Cuesta ~750 MB de memoria fija; el servidor tiene unos 9 GB libres.
+4. **Que la encuentren los buscadores**: es una pieza del portfolio (`import public` no pone `noindex`).
+5. **Adaptada al móvil** (agente `web`, solo CSS; por encima de 768 px, idéntica).
+
+### Cómo se publicó
+
+- Contenedor `spire` (`compose.yml`, imagen `spire:local`, modelos en `/srv/docker/spire/modelos`), `make publicar`.
+- Caddy: bloque `http://spire.alejandrogs.dev` con `import public`; la CSP la pone Caddy (la misma de la app más un
+  nonce por petición, para el script que inyecta Cloudflare, como en madrid3d), cuerpos de `/predict` de 32 KB como
+  mucho (413) y 30 predicciones por minuto e IP real (`{client_ip}`; 429). Copia previa:
+  `homelab-ops/cloudflared/Caddyfile.snapshot-2026-12-03-2246-antes-spire`.
+- Cloudflare: regla `spire.alejandrogs.dev → http://caddy:80` en el túnel y CNAME con proxy (copia previa de la
+  configuración del túnel: `homelab-ops/cloudflared/tunnel-config.snapshot-2026-12-03-2247-antes-spire.json`).
+- Comprobado desde fuera: páginas, `/predict` y recorrido en Firefox (390 y 1440 px) con 8 predicciones, 6 imágenes y
+  ninguna infracción de la CSP; HSTS y `nosniff` los pone Cloudflare.

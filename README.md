@@ -6,6 +6,8 @@ con ~325 000 combates reales. Proyecto final del bootcamp de Data Science y Mach
 **Desde 2026-12 corre entero en un servidor propio** (antes, la demo necesitaba arrancar el Flask en tu ordenador):
 una app FastAPI que sirve la web y la predicción, con el modelo reentrenado a partir de los datos públicos.
 
+**Demo: https://spire.alejandrogs.dev**
+
 ## Cómo se levanta
 
 ```bash

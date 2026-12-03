@@ -2,7 +2,7 @@
 CRUDOS  ?= $(HOME)/.cache/spire/crudos
 MODELOS ?= /srv/docker/test/spire/modelos
 
-.PHONY: test imagen-test entrenar-test publicar-test
+.PHONY: test imagen-test entrenar-test publicar-test publicar
 
 test:
 	.venv/bin/python -m pytest -q tests
@@ -20,3 +20,10 @@ entrenar-test: imagen-test
 
 publicar-test: imagen-test
 	docker compose -f compose.test.yml up -d --wait
+
+# Producción (spire.alejandrogs.dev). Copia los modelos de pruebas (misma imagen y versiones) y reconstruye.
+MODELOS_PROD ?= /srv/docker/spire/modelos
+publicar:
+	mkdir -p $(MODELOS_PROD)
+	cp $(MODELOS)/*.joblib $(MODELOS)/metricas.json $(MODELOS_PROD)/
+	docker compose -f compose.yml up -d --build --wait

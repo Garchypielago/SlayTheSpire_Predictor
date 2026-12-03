@@ -176,7 +176,7 @@ reliquia desconocida rompía la petición.
       la familia «pública con servidor» si el usuario acepta las excepciones, y que el siguiente UID libre pase a 10005.
 - [ ] Commit (en este repo y en homelab-ops).
 
-### Fase 2, no se hace sin el visto bueno del usuario: publicar
+### Fase 2: publicar (hecha el 2026-12-03, ver «Cómo se publicó» en ADR-0001; sin Sablier, por decisión)
 
 `compose.yml` de producción (`spire`, imagen `spire:local`, modelos en `/srv/docker/spire/modelos`, con Sablier para
 que duerma si nadie lo usa); nombre `spire.alejandrogs.dev` en el túnel (API de Cloudflare); bloque
