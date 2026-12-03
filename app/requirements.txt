@@ -1,0 +1,8 @@
+# Versiones fijas: los modelos (joblib) solo se pueden cargar con la misma scikit-learn/numpy con que se entrenaron.
+# Si se cambia alguna de esas dos, hay que reentrenar (docs/operacion.md).
+fastapi==0.165.1
+uvicorn==0.55.0
+pandas==3.1.2
+numpy==2.5.5
+scikit-learn==1.9.1
+joblib==1.6.0

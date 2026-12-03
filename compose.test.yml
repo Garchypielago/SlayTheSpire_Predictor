@@ -1,0 +1,29 @@
+# Entorno de pruebas (solo VPN y casa, ver ~/Repos/homelab-ops/test/README.md):
+#   https://spire.test.alejandrogs.dev  → contenedor test-spire, puerto 80 (bloque genérico de sites/vpn.test.caddy)
+# Levantar:  make publicar-test     Reentrenar: make entrenar-test (docs/operacion.md)
+name: spire-test
+services:
+  test-spire:
+    build: ./app
+    image: spire:test   # otra etiqueta que producción: un reinicio de producción no coge pruebas
+    container_name: test-spire
+    restart: unless-stopped
+    environment:
+      PORT: "80"
+    sysctls:
+      net.ipv4.ip_unprivileged_port_start: "0"   # escuchar en el 80 sin ser root
+    volumes:
+      # Modelos de garchy (644): la app los lee como 10004 y no puede cambiarlos.
+      - /srv/docker/test/spire/modelos:/modelos:ro
+    read_only: true
+    tmpfs: ["/tmp:size=16m"]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 768m
+    cpus: "1"
+    pids_limit: 64
+    networks: [web]
+
+networks:
+  web:
+    external: true

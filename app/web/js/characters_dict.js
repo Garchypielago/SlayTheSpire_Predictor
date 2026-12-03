@@ -1,7 +1,7 @@
 
 const characters_dict = {
     'Ironclad': {
-        'img': '../WebApp/imagenes_extra/IroncladButton.webp',
+        'img': 'imagenes_extra/IroncladButton.webp',
         'max_hp': 80,
         'model': 'extra_trees_ironclad.pkl',
         'initial_cards': ['Strike_R','Strike_R','Strike_R','Strike_R','Strike_R', 'Defend_R','Defend_R','Defend_R','Defend_R','Bash'],
@@ -129,7 +129,7 @@ const characters_dict = {
             'Writhe': 'https://static.wikia.nocookie.net/slay-the-spire/images/6/6e/Writhe.png'}
     },
     'Silent': {
-        'img': '../WebApp/imagenes_extra/SilentButton.webp',
+        'img': 'imagenes_extra/SilentButton.webp',
         'max_hp': 70,
         'model': 'extra_trees_silent.pkl',
         'initial_cards': ['Strike_G','Strike_G','Strike_G','Strike_G','Strike_G','Defend_G','Defend_G','Defend_G','Defend_G','Defend_G','Neutralize','Survivor'],
@@ -254,7 +254,7 @@ const characters_dict = {
             'Writhe': 'https://static.wikia.nocookie.net/slay-the-spire/images/6/6e/Writhe.png'}
     },
     'Defect': {
-        'img': '../WebApp/imagenes_extra/DefectButton.webp',
+        'img': 'imagenes_extra/DefectButton.webp',
         'max_hp': 75,
         'model': 'extra_trees_defect.pkl',
         'initial_cards': ['Strike_B','Strike_B','Strike_B','Strike_B','Defend_B','Defend_B','Defend_B','Defend_B','Zap','Dualcast'],
@@ -373,7 +373,7 @@ const characters_dict = {
             'Zap': 'https://static.wikia.nocookie.net/slay-the-spire/images/0/0b/Zap.png'}
     },
     'Watcher': {
-        'img': '../WebApp/imagenes_extra/WatcherButton.webp',
+        'img': 'imagenes_extra/WatcherButton.webp',
         'max_hp': 75,
         'model': 'extra_trees_watcher.pkl',
         'initial_cards': ['Strike_P','Strike_P','Strike_P','Strike_P','Defend_P','Defend_P','Defend_P','Defend_P','Eruption', 'Vigilance','AscendersBane'],

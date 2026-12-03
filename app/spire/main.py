@@ -4,6 +4,7 @@ No guarda nada de quien la usa (sin base de datos ni cookies). Las cabeceras com
 """
 from __future__ import annotations
 
+import mimetypes
 import os
 from pathlib import Path
 from typing import Annotated, Literal
@@ -15,6 +16,8 @@ from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, ConfigDict, Field, StringConstraints, model_validator
 
 from . import prediccion
+
+mimetypes.add_type("font/woff2", ".woff2")   # si no, sale como application/octet-stream
 
 WEB = Path(__file__).resolve().parent.parent / "web"
 CSP = ("default-src 'self'; img-src 'self' https://static.wikia.nocookie.net; style-src 'self'; script-src 'self'; "

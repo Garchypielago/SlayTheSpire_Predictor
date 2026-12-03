@@ -1,8 +1,37 @@
 # 🃏 Slay the Spire Predictor
 
+Predice qué carta o reliquia te conviene coger en *Slay the Spire*, con un modelo de regresión por personaje entrenado
+con ~325 000 combates reales. Proyecto final del bootcamp de Data Science y Machine Learning de IDBootcamp (2024).
+
+**Desde 2026-12 corre entero en un servidor propio** (antes, la demo necesitaba arrancar el Flask en tu ordenador):
+una app FastAPI que sirve la web y la predicción, con el modelo reentrenado a partir de los datos públicos.
+
+## Cómo se levanta
+
+```bash
+python3 -m venv .venv && .venv/bin/pip install -r app/requirements.txt -r requirements-dev.txt
+make test             # tests
+make entrenar-test    # baja los datos (~150 MB) y entrena los 4 modelos en /srv/docker/test/spire/modelos
+make publicar-test    # contenedor test-spire → https://spire.test.alejandrogs.dev (solo VPN y casa)
+```
+
+Sin Docker: `SPIRE_MODELOS=<carpeta> .venv/bin/uvicorn --app-dir app spire.main:build --factory` y
+`.venv/bin/python -m spire.entrenar --crudos <dir> --modelos <dir>` (con `PYTHONPATH=app`).
+
+| Qué | Dónde |
+|---|---|
+| Datos y entrenamiento | `app/spire/datos.py`, `app/spire/entrenar.py` (hacen lo mismo que los cuadernos de `Machine_learning/` y `Trainer/`) |
+| API | `app/spire/main.py` (`POST /predict`, `GET /healthz`) y `app/spire/prediccion.py` |
+| Web | `app/web/` (las páginas originales, sin código en línea) |
+| Manejo diario | `docs/operacion.md` · piezas: `docs/piezas.md` · decisiones: `docs/adr/` · plan: `docs/plan-migracion.md` |
+
+---
+
+## Proyecto original (2024)
+
 Este proyecto predice las mejores opciones de cartas y reliquias en el juego *Slay the Spire* utilizando modelos de regresión entrenados con datos específicos de cada personaje.
 
-## 📂 Estructura del Proyecto
+### 📂 Estructura del Proyecto
 
 ### 🔍 Machine Learning
 Contiene los scripts para el análisis exploratorio, web scraping y la creación de los datasets de los combates de cada personaje.
@@ -27,20 +56,20 @@ Contiene todo lo necesario para que la interfaz de la web y el servidor funcione
 
 - **🏠 index.html**: Página de inicio de la web donde se escoge el personaje.
 
-  ![Captura de pantalla de index.html](./WebApp/imagenes_extra/index_image.png)
+  ![Captura de pantalla de index.html](./app/web/imagenes_extra/index_image.png)
 
 - **📊 main.html**: Dashboard principal donde se muestran las características iniciales del personaje. Permite actualizar la vida y las cartas para hacer predicciones basadas en la situación de la partida.
 
-  ![Captura de pantalla de main.html](./WebApp/imagenes_extra/main_image.png)
+  ![Captura de pantalla de main.html](./app/web/imagenes_extra/main_image.png)
 
-## 🚀 Instalación
+### 🚀 Instalación (original, ya no aplica)
 
 1. Clona este repositorio.
 2. Instala las dependencias necesarias con `pip install -r requirements.txt`.
 3. Ejecuta el servidor Flask: `python flask/app.py`.
 4. Abre `index.html` en tu navegador para comenzar.
 
-## 🎬 Demo
+### 🎬 Demo (original, DriveToWeb ya no existe)
 
 (Para que funcione, antes tienes que descargar todo lo que se encuentra en este [enlace](https://drive.google.com/drive/folders/1Mwjcs4cMMV7hT14UV3fOFhVuX-5L6Mgh?usp=sharing) y ejecutar el archivo app.py)
 Una vez tengas los archivos necesarios, puedes ver una demo del proyecto [aquí](https://slaythespirepredictor1.on.drv.tw/Bootcamp/Proyecto_Final/Webapp/).

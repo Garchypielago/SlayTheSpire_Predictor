@@ -4,8 +4,34 @@ function Redirect(url) {
 }
 
 function GetCharacter() {
-    const urlParams = new URLSearchParams(window.location.search);
-    return urlParams.get('char');
+    // Solo uno de los cuatro personajes; cualquier otra cosa vuelve a la portada.
+    const character = new URLSearchParams(window.location.search).get('char');
+    if (!Object.prototype.hasOwnProperty.call(characters_dict, character)) {
+        Redirect('index.html');
+        throw new Error('unknown character');
+    }
+    return character;
+}
+
+// Imágenes de cartas y reliquias: vienen de la wiki (Fandom), sin decirle desde qué página se piden.
+// Si no cargan, se ve la imagen «no card found» con el nombre encima.
+function GameImage(src, name, className, id) {
+    const img = document.createElement('img');
+    img.id = id;
+    img.alt = name;
+    img.title = name;
+    img.className = className;
+    img.referrerPolicy = 'no-referrer';
+    img.addEventListener('error', () => {
+        img.src = 'imagenes_extra/nocardfound.png';
+        img.classList.add('image-missing');
+    }, { once: true });
+    img.src = src;
+    return img;
+}
+
+function ShowPredictionError(ids) {
+    ids.forEach(id => { document.getElementById(id).textContent = 'prediction unavailable'; });
 }
 
 const button_choose_cards = document.getElementById('choose-better-cards')
@@ -54,7 +80,12 @@ function LoadCharacterData() {
 
     const character = GetCharacter();
     const character_data = characters_dict[character];
-    document.getElementById('character-name').innerHTML = '<img src="'+ character_data.img+'" class="logo-char">' + character;
+    const characterName = document.getElementById('character-name');
+    const logo = document.createElement('img');
+    logo.src = character_data.img;
+    logo.alt = '';
+    logo.className = 'logo-char';
+    characterName.replaceChildren(logo, document.createTextNode(character));
     document.getElementById('max-hp').value = character_data.max_hp;
     document.getElementById('entering-hp').value = character_data.max_hp;
     
@@ -147,12 +178,7 @@ function updateCardImage(cardposition) {
     if (cardImages.hasOwnProperty(searchKey)) {
         const imgSrc = cardImages[searchKey];
 
-        // Crea la nueva imagen
-        const imgElement = document.createElement("img");
-        imgElement.id = cardposition;
-        imgElement.src = imgSrc;
-        imgElement.alt = searchKey;
-        imgElement.className = "card-image";
+        const imgElement = GameImage(imgSrc, searchKey, "card-image", cardposition);
 
         // Reemplaza el contenido del div
         placeholder.innerHTML = "";
@@ -186,12 +212,7 @@ function updateRelicImage(relposition) {
     if (relicImages.hasOwnProperty(searchKey)) {
         const imgSrc = relicImages[searchKey];
 
-        // Crea la nueva imagen
-        const imgElement = document.createElement("img");
-        imgElement.id = relposition;
-        imgElement.src = imgSrc;
-        imgElement.alt = searchKey;
-        imgElement.className = "relic-image";
+        const imgElement = GameImage(imgSrc, searchKey, "relic-image", relposition);
 
         // Reemplaza el contenido del div
         placeholder.innerHTML = "";
@@ -253,6 +274,11 @@ function selectSuggestion(suggestion, position) {
 }
 
 
+// «Skip: <br>0.123 GWI», sin construir HTML con texto.
+function SkipText(id, value) {
+    document.getElementById(id).replaceChildren('Skip: ', document.createElement('br'), (value/21).toFixed(3) + ' GWI');
+}
+
 function chooseBetterCards() {
     const maxHP = document.getElementById('max-hp').value;
     const enteringHP = document.getElementById('entering-hp').value;
@@ -282,7 +308,7 @@ function chooseBetterCards() {
         cards
     ];
 
-    fetch('http://localhost:5000/predict', {
+    fetch('/predict', {
         method: 'POST',
         headers: {
             'Content-Type': 'application/json'
@@ -295,14 +321,20 @@ function chooseBetterCards() {
             relics: relics
         })
     })
-    .then(response => response.json())
-    .then(predictions => {
-        document.getElementById('card1-prediction').innerHTML = (predictions[0]/21).toFixed(3) + ' GWI';
-        document.getElementById('card2-prediction').innerHTML = (predictions[1]/21).toFixed(3) + ' GWI';
-        document.getElementById('card3-prediction').innerHTML = (predictions[2]/21).toFixed(3) + ' GWI';
-        document.getElementById('skip-prediction').innerHTML = `Skip: <br>${(predictions[3]/21).toFixed(3)} GWI`;
+    .then(response => {
+        if (!response.ok) throw new Error('HTTP ' + response.status);
+        return response.json();
     })
-    .catch(error => console.error('Error:', error));
+    .then(predictions => {
+        document.getElementById('card1-prediction').textContent = (predictions[0]/21).toFixed(3) + ' GWI';
+        document.getElementById('card2-prediction').textContent = (predictions[1]/21).toFixed(3) + ' GWI';
+        document.getElementById('card3-prediction').textContent = (predictions[2]/21).toFixed(3) + ' GWI';
+        SkipText('skip-prediction', predictions[3]);
+    })
+    .catch(error => {
+        console.error('Error:', error);
+        ShowPredictionError(['card1-prediction', 'card2-prediction', 'card3-prediction', 'skip-prediction']);
+    });
 }
 
 
@@ -335,7 +367,7 @@ function chooseBetterRelics() {
         relics
     ];
 
-    fetch('http://localhost:5000/predict', {
+    fetch('/predict', {
         method: 'POST',
         headers: {
             'Content-Type': 'application/json'
@@ -348,14 +380,20 @@ function chooseBetterRelics() {
             cards: cards
         })
     })
-    .then(response => response.json())
+    .then(response => {
+        if (!response.ok) throw new Error('HTTP ' + response.status);
+        return response.json();
+    })
     .then(predictions => {
         document.getElementById('relic1-prediction').textContent = (predictions[0]/21).toFixed(3) + ' GWI';
         document.getElementById('relic2-prediction').textContent = (predictions[1]/21).toFixed(3) + ' GWI';
         document.getElementById('relic3-prediction').textContent = (predictions[2]/21).toFixed(3) + ' GWI';
-        document.getElementById('relic-skip-prediction').innerHTML = `Skip: <br>${(predictions[3]/21).toFixed(3)} GWI`;
+        SkipText('relic-skip-prediction', predictions[3]);
     })
-    .catch(error => console.error('Error:', error));
+    .catch(error => {
+        console.error('Error:', error);
+        ShowPredictionError(['relic1-prediction', 'relic2-prediction', 'relic3-prediction', 'relic-skip-prediction']);
+    });
 }
 
 
@@ -543,3 +581,21 @@ function addRelicToList() {
     document.getElementById('suggestions-relic0').innerHTML = '';
 
 }
+
+// Antes, onclick/onkeyup en el HTML (la CSP los bloquea). Mismos manejadores, conectados desde aquí.
+function on(id, event, handler) {
+    document.getElementById(id).addEventListener(event, handler);
+}
+on('abandon-run', 'click', () => Redirect('index.html'));
+on('card0-search', 'keyup', () => { showSuggestionsList('card0'); eneableButtonAddCard(); });
+on('card0-search', 'keydown', eneableButtonAddCard);
+on('add-card', 'click', addCardToList);
+on('relic0-search', 'keyup', () => { showSuggestionsList('relic0'); eneableButtonAddRelic(); });
+on('relic0-search', 'keydown', eneableButtonAddRelic);
+on('add-relic', 'click', addRelicToList);
+['card1', 'card2', 'card3'].forEach(p => on(p + '-search', 'keyup', () => { updateCardImage(p); showSuggestions(p); }));
+['relic1', 'relic2', 'relic3'].forEach(p => on(p + '-search', 'keyup', () => { updateRelicImage(p); showSuggestions(p); }));
+on('choose-better-cards', 'click', chooseBetterCards);
+on('clear-cards', 'click', clearCards);
+on('choose-better-relics', 'click', chooseBetterRelics);
+on('clear-relics', 'click', clearRelics);
