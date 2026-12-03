@@ -38,3 +38,14 @@ los modelos, dice con qué versión y ajustes se entrenaron y su precisión.
 - Las predicciones dicen «prediction unavailable» → `docker logs test-spire` (sin registro de accesos a propósito:
   solo salen errores).
 - No se ven las imágenes de cartas → Fandom no responde o ha cambiado las direcciones; la predicción va igual.
+
+## Probar la web como una persona
+
+`scripts/recorrido_firefox.py` abre Firefox sin ventana (Marionette, sin instalar nada), elige tres cartas y tres
+reliquias pulsando las sugerencias, añade una carta al mazo, pide las dos predicciones y guarda una captura:
+
+```bash
+IP=$(docker inspect -f '{{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}' test-spire)
+python3 -I scripts/recorrido_firefox.py http://$IP /tmp 1920
+# debe dar 8 predicciones, todas las imágenes cargadas y "csp": []
+```

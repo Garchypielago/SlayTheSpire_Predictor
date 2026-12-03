@@ -35,11 +35,21 @@ Proyecto final del bootcamp de data science (IDBootcamp, diciembre de 2024). Ana
 
 ### Medidas del modelo (2026-12-03, scikit-learn 1.9.1)
 
-R² con un 20 % de partidas apartadas; MB = archivo joblib comprimido.
+Ironclad (el personaje con más partidas: 125 134 y 401 columnas), entrenado con el 80 % y medido con el 20 % apartado;
+MB = archivo joblib comprimido de ese modelo. 100 árboles, `random_state=42`, como el original.
 
-| Personaje | Partidas | Columnas | hojas ≥ 10: R² / MB |
+| Hojas de al menos | R² | MB en disco | Entrenar |
 |---|---|---|---|
-| Ironclad | 125 134 | 401 | 0,944 / 40,0 |
+| 1 (el original) | 0,976 | 223 | 6 min |
+| 3 | 0,968 | 102 | 5 min |
+| **5 (elegida)** | **0,959** | **63** | 5 min |
+| 10 | 0,944 | 32 | 5 min |
+
+Regla fijada en el plan antes de medir: el menor tamaño que no pierda más de 0,02 de R² frente al original → **5**
+(pierde 0,016). Con hojas de 1, solo Ironclad pide más de 1 GB de memoria más al cargarse. Con hojas de 10, los cuatro
+modelos juntos ocupan 97 MB en disco y el contenedor se queda en 519 MB de memoria (pico medido en su cgroup).
+El objetivo (`level_asc_floor` = ascensión × 100 + piso en 0–100) depende mucho de la ascensión, que se deduce del
+mazo y la vida; por eso el R² sale tan alto: no es «acierta el 96 % de las veces». La web lo divide entre 21 («GWI»).
 
 ## Alternativas consideradas
 

@@ -2,7 +2,7 @@
 
 Revisado: 2026-12-03 · Formato: `homelab-ops/estandar/apps.md`, sección 9.
 
-La web, el modelo, las letras y Bootstrap se sirven desde casa. Lo único que se pide fuera mientras funciona son las
+La web, el modelo, las letras y Bootstrap se sirven desde este servidor. Lo único que se pide fuera mientras funciona son las
 imágenes de cartas y reliquias (las pide el navegador a la wiki de Fandom); los datos de partidas se bajan de GitHub
 solo al entrenar.
 
@@ -24,8 +24,8 @@ solo al entrenar.
 | numpy | librería | 2.5.5 | servidor | cálculo; fijada porque los modelos guardados dependen de ella | a mano en `app/requirements.txt`; si cambia, reentrenar |
 | pandas | librería | 3.1.2 | servidor | preparar la tabla de entrenamiento | a mano en `app/requirements.txt` |
 | joblib | librería | 1.6.0 | servidor | guardar y cargar los modelos | a mano en `app/requirements.txt` |
-| Bootstrap (solo CSS) | librería | 5.1.3 (huella SRI `sha384-1BmE4k…`, comprobada por `tests/test_web.py`) | casa | rejilla y tarjetas de las páginas originales | a mano: bajar el CSS, comprobar la huella y cambiar el test |
-| Kreon | letra | 2.002 | casa | la letra del diseño original | copia de `homelab-ops/estandar/fuentes` (lo vigila su test) |
+| Bootstrap (solo CSS) | librería | 5.1.3 (huella SRI `sha384-1BmE4k…`, comprobada por `tests/test_web.py`) | navegador | rejilla y tarjetas de las páginas originales | a mano: bajar el CSS, comprobar la huella y cambiar el test |
+| Kreon | letra | 2.002 | navegador | la letra del diseño original | copia de `homelab-ops/estandar/fuentes` (lo vigila su test) |
 | Partidas de Slay the Spire | datos | 9 JSON de 2020 (huellas sha256 en `app/spire/datos.py`) | servidor | datos de entrenamiento del proyecto original | no cambian; si el origen cambia, la huella lo detecta |
 
 Las librerías que estas arrastran (pydantic, starlette, scipy…) no están fijadas: se resuelven al construir la imagen.

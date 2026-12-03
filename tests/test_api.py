@@ -78,7 +78,8 @@ def test_texto_plano_422(cliente):
 def test_sin_modelos_503(tmp_path):
     c = TestClient(main.build(modelos=tmp_path))
     assert c.post("/predict", json=_cartas()).status_code == 503
-    assert c.get("/healthz").json() == {"ok": False, "modelos": []}
+    r = c.get("/healthz")
+    assert r.status_code == 503 and r.json() == {"ok": False, "modelos": []}
 
 
 def test_healthz(cliente):
@@ -101,3 +102,17 @@ def test_solo_csp(cliente):
 def test_paginas(cliente):
     assert "Choose Your Character" in cliente.get("/").text
     assert cliente.get("/main.html").status_code == 200
+
+
+@pytest.mark.parametrize("ruta,esperado", [
+    ("/", "no-cache"), ("/js/app.js", "no-cache"), ("/css/styles_main.css", "no-cache"), ("/no-existe", "no-cache"),
+    ("/fonts/kreon-latin-wght-normal.woff2", "public, max-age=86400"), ("/imagenes_extra/Logo.png", "public, max-age=86400"),
+])
+def test_cache(cliente, ruta, esperado):
+    """El JS y el CSS se revalidan siempre (si no, tras publicar, Cloudflare serviría el viejo un día)."""
+    assert cliente.get(ruta).headers["Cache-Control"] == esperado
+
+
+def test_predict_no_se_guarda(cliente):
+    assert cliente.post("/predict", json=_cartas()).headers["Cache-Control"] == "no-store"
+    assert cliente.post("/predict", json={"x": 1}).headers["Cache-Control"] == "no-cache"

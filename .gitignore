@@ -2,6 +2,7 @@
 *.csv
 *.pptx
 imagenes_cartas
-imagenes_reliquias.venv/
+imagenes_reliquias
+.venv/
 __pycache__/
 .pytest_cache/

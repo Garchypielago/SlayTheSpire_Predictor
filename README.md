@@ -65,7 +65,7 @@ Contiene todo lo necesario para que la interfaz de la web y el servidor funcione
 ### 🚀 Instalación (original, ya no aplica)
 
 1. Clona este repositorio.
-2. Instala las dependencias necesarias con `pip install -r requirements.txt`.
+2. Instala las dependencias necesarias con `pip install -r requirements.txt` (ese archivo nunca estuvo en el repo; hoy, ver «Cómo se levanta»).
 3. Ejecuta el servidor Flask: `python flask/app.py`.
 4. Abre `index.html` en tu navegador para comenzar.
 

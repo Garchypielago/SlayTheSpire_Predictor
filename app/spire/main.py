@@ -59,13 +59,17 @@ def build(modelos: Path | None = None) -> FastAPI:
         resp = await call_next(request)
         resp.headers["Content-Security-Policy"] = CSP
         if "Cache-Control" not in resp.headers:
-            html = resp.headers.get("content-type", "").startswith("text/html")
-            resp.headers["Cache-Control"] = "no-cache" if html else "public, max-age=86400"
+            # Todo se revalida (StaticFiles da ETag, así que cuesta poco): un app.js nuevo llega en cuanto se publica.
+            # Solo imágenes y letras, que no cambian, se guardan un día.
+            fijo = request.url.path.startswith(("/imagenes_extra/", "/fonts/")) and resp.status_code == 200
+            resp.headers["Cache-Control"] = "public, max-age=86400" if fijo else "no-cache"
         return resp
 
     @app.get("/healthz")
     def healthz():
-        return {"ok": bool(cargados), "modelos": sorted(cargados)}
+        # Sin modelos, 503: así Docker la ve «unhealthy» en vez de sana pero respondiendo 503 a todo.
+        return JSONResponse({"ok": bool(cargados), "modelos": sorted(cargados)}, status_code=200 if cargados else 503,
+                            headers={"Cache-Control": "no-store"})
 
     @app.post("/predict")
     async def predict(p: Peticion):

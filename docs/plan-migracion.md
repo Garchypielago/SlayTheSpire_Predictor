@@ -94,7 +94,9 @@ Mismo resultado que `Machine_learning/Load_data/create_dataset.ipynb`: el mismo 
 - [ ] Test `test_guarda_y_carga`: entrenar con la muestra, guardar, cargar y predecir da un `float`.
 - [ ] Implementar y pasar tests.
 - [ ] **Medir** con los datos reales (en el contenedor, tarea 4): `min_samples_leaf` = 1 (original), 3, 5, 10. Elegir
-      el menor que deje los cuatro modelos en ≤ 400 MB en total con R² ≤ 0,02 por debajo del de 1. Apuntar la tabla
+      el menor que deje los cuatro modelos en ≤ 400 MB en total con R² ≤ 0,02 por debajo del de 1. (Hecho 2026-12-03: hojas de 5. El límite de 400 MB era de memoria del contenedor y no se
+      cumple ni con hojas de 10, que ya dan 519 MB porque Python y scikit-learn ocupan su parte: se queda en el
+      límite del compose, medido. Ver ADR-0001.) Apuntar la tabla
       y la elección en el ADR. Commit.
 
 ### Tarea 3: API (`spire.prediccion` y `spire.main`)

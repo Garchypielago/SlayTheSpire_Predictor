@@ -25,7 +25,7 @@ from sklearn.preprocessing import MaxAbsScaler
 
 from . import datos
 
-MIN_SAMPLES_LEAF = 1   # se fija tras medir (docs/adr/0001)
+MIN_SAMPLES_LEAF = 5   # medido 2026-12-03: R² 0,959 frente a 0,976 con hojas de 1, y un tercio del tamaño (ADR-0001)
 
 
 def entrenar(X: pd.DataFrame, y: pd.Series, *, min_samples_leaf: int, n_estimators: int = 100,
