@@ -5,51 +5,66 @@
 | Qué | Dónde |
 |---|---|
 | Código | `~/Repos/spire-predictor` (`app/spire` = Python, `app/web` = páginas) |
-| Producción | `https://spire.alejandrogs.dev` (público) → contenedor `spire` (`compose.yml`), modelos en `/srv/docker/spire/modelos` |
-| Pruebas | `https://spire.test.alejandrogs.dev` (solo VPN y casa) → contenedor `test-spire` (`compose.test.yml`) |
-| Modelos de pruebas | `/srv/docker/test/spire/modelos` (de garchy, el contenedor los lee en solo lectura) |
-| Datos para entrenar | `~/.cache/spire/crudos` (~150 MB; fuera de la copia mensual: se pueden volver a bajar) |
+| Producción | `https://spire.alejandrogs.dev` (público) → contenedor `spire` (`compose.yml`), **bajo demanda** (Sablier) |
+| Pruebas | `https://spire.test.alejandrogs.dev` (solo VPN y casa) → contenedor `test-spire` (`compose.test.yml`), apagado si no se usa |
+| Modelos | **dentro de la imagen** (`/modelos`), entrenados al construirla (ADR-0002). Una sola copia en disco para pruebas y producción |
+| Imágenes de cartas y reliquias | `/srv/docker/spire/imagenes` (unos pocos MB; `docs/imagenes.md`), montada en solo lectura en los dos |
+
+Ya no existen `/srv/docker/spire/modelos`, `/srv/docker/test/spire/modelos` ni `~/.cache/spire`.
 
 ## Tareas
 
 ```bash
 cd ~/Repos/spire-predictor
 make test            # tests (necesita .venv: python3 -m venv .venv && .venv/bin/pip install -r app/requirements.txt -r requirements-dev.txt)
-make publicar-test   # reconstruye la imagen y reinicia test-spire
-make entrenar-test   # reentrena los 4 modelos con la imagen de pruebas (baja los datos si faltan); luego:
-docker restart test-spire   # los modelos se cargan al arrancar
+make publicar-test   # construye la imagen y enciende test-spire (apágalo luego: make parar-test)
+make publicar        # construye la imagen y pone en marcha spire (Sablier la apagará si nadie entra)
+make reentrenar      # reconstruye sin caché: vuelve a entrenar (~13 min, ~4 GB de memoria); luego make publicar
 ```
 
-Producción: probar primero en pruebas y después `make publicar` (copia los modelos de pruebas y reconstruye `spire`).
-Si cambian los modelos, `make publicar` y listo (se cargan al arrancar).
+Construir solo vuelve a entrenar si cambian `app/requirements.txt`, `app/spire/datos.py` o `app/spire/entrenar.py`.
+Lo demás (web, `main.py`, `prediccion.py`) se reconstruye en segundos.
 
-Comprobar sin el móvil:
+## Encendido bajo demanda
+
+Funciona igual que JobBot y Jellyfin (`homelab-ops/ondemand/README.md`):
+- Caddy pregunta a Sablier antes de cada petición (`import ondemand_wait spire`).
+- Si `spire` está apagado, Sablier lo enciende y retiene la petición hasta que la app está sana (unos 8 s).
+- Pasados 30 minutos sin peticiones, la apaga.
+- En el panel aparece **dormida** (anillo azul), no caída.
 
 ```bash
-curl -s --interface 10.8.0.1 --resolve spire.test.alejandrogs.dev:443:10.8.0.1 https://spire.test.alejandrogs.dev/healthz
+docker ps -a --filter label=sablier.group=spire   # ¿encendida o dormida?
+docker logs --since 10m sablier                    # si no despierta
+```
+
+## Comprobar
+
+```bash
+curl -s https://spire.alejandrogs.dev/healthz     # la despierta si dormía
 # {"ok":true,"modelos":["Defect","Ironclad","Silent","Watcher"]}
+python3 -I scripts/recorrido_firefox.py https://spire.alejandrogs.dev /tmp 390
+# debe dar 8 predicciones, todas las imágenes cargadas y "csp": []
 ```
 
 ## Cuándo hay que reentrenar
 
 Los modelos guardados solo se pueden cargar con la **misma** versión de scikit-learn y numpy con la que se
-entrenaron (`app/requirements.txt`). Si se cambia alguna: `make entrenar-test` y reiniciar. `metricas.json`, junto a
-los modelos, dice con qué versión y ajustes se entrenaron y su precisión.
+entrenaron. Como se entrenan dentro de la imagen, cambiar `app/requirements.txt` ya rehace esa capa sola. En
+`/modelos/metricas.json`, dentro del contenedor, están la versión, los ajustes y la precisión.
 
 ## Si algo va mal
 
-- `/healthz` dice `"ok": false` → no hay modelos en la carpeta: `make entrenar-test`.
-- Las predicciones dicen «prediction unavailable» → `docker logs test-spire` (sin registro de accesos a propósito:
-  solo salen errores).
-- No se ven las imágenes de cartas → Fandom no responde o ha cambiado las direcciones; la predicción va igual.
+- La web tarda unos segundos la primera vez → es normal: estaba dormida.
+- `/healthz` dice `"ok": false` → la imagen no tiene modelos: `make reentrenar && make publicar`.
+- Las predicciones dicen «prediction unavailable» → `docker logs spire`. No hay registro de accesos, a propósito:
+  solo salen errores.
+- Falta una imagen de carta → sale la silueta. Para rehacerla, mira `docs/imagenes.md`.
 
 ## Probar la web como una persona
 
-`scripts/recorrido_firefox.py` abre Firefox sin ventana (Marionette, sin instalar nada), elige tres cartas y tres
-reliquias pulsando las sugerencias, añade una carta al mazo, pide las dos predicciones y guarda una captura:
-
-```bash
-IP=$(docker inspect -f '{{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}' test-spire)
-python3 -I scripts/recorrido_firefox.py http://$IP /tmp 1920
-# debe dar 8 predicciones, todas las imágenes cargadas y "csp": []
-```
+`scripts/recorrido_firefox.py` abre Firefox sin ventana (Marionette, sin instalar nada) y hace esto:
+- elige tres cartas y tres reliquias pulsando las sugerencias;
+- añade una carta al mazo;
+- pide las dos predicciones;
+- guarda una captura.

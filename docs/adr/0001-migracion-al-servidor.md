@@ -80,8 +80,8 @@ El usuario pidió que las tomara Claude («adelante, hazlas»). Se puede cambiar
 
 1. **Aspecto del juego y solo inglés**, como el proyecto original (excepción a la sección 5 del estándar: lo público
    va con el estilo del portfolio y en dos idiomas). Es la demo de un proyecto ya presentado; se enseña tal cual.
-2. **Imágenes desde Fandom en el navegador**, sin `Referer`. El servidor no puede bajarlas y hacerlo a mano son ~480.
-3. **Siempre encendida** (sin Sablier): la primera visita desde LinkedIn no espera a que carguen ~750 MB de modelos.
+2. ~~Imágenes desde Fandom en el navegador~~ → **cambiada por ADR-0002**: imágenes en el servidor (wiki.gg, una vez).
+3. ~~Siempre encendida~~ (cambiada por ADR-0002: bajo demanda con Sablier). Era: la primera visita desde LinkedIn no espera a que carguen ~750 MB de modelos.
    Cuesta ~750 MB de memoria fija; el servidor tiene unos 9 GB libres.
 4. **Que la encuentren los buscadores**: es una pieza del portfolio (`import public` no pone `noindex`).
 5. **Adaptada al móvil** (agente `web`, solo CSS; por encima de 768 px, idéntica).

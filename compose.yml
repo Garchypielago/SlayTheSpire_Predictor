@@ -1,16 +1,20 @@
 # Producción: https://spire.alejandrogs.dev (público, por el túnel de Cloudflare → Caddy → spire:8000).
 # Bloque de Caddy: `http://spire.alejandrogs.dev` en /srv/docker/caddy/Caddyfile (CSP con nonce, 32 KB y 30
-# predicciones por minuto e IP). Siempre encendida (decisión 2026-12-03, ADR-0001).
-# Modelos en /srv/docker/spire/modelos (de garchy, 644; ~185 MB). Desplegar: make publicar. Reentrenar: docs/operacion.md.
+# predicciones por minuto e IP, y Sablier: se enciende con la primera visita y se apaga tras 30 min sin uso).
+# Los modelos van dentro de la imagen (ADR-0002). Imágenes de cartas: /srv/docker/spire/imagenes (docs/imagenes.md).
+# Desplegar: make publicar.
 name: spire
 services:
   spire:
     build: ./app
     image: spire:local
     container_name: spire
-    restart: unless-stopped
+    restart: unless-stopped   # NO "always": Docker lo reencendería al reiniciar el servidor (homelab-ops/ondemand)
+    labels:
+      sablier.enable: "true"
+      sablier.group: spire
     volumes:
-      - /srv/docker/spire/modelos:/modelos:ro
+      - /srv/docker/spire/imagenes:/app/web/img:ro
     read_only: true
     tmpfs: ["/tmp:size=16m"]
     cap_drop: [ALL]

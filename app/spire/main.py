@@ -20,7 +20,7 @@ from . import prediccion
 mimetypes.add_type("font/woff2", ".woff2")   # si no, sale como application/octet-stream
 
 WEB = Path(__file__).resolve().parent.parent / "web"
-CSP = ("default-src 'self'; img-src 'self' https://static.wikia.nocookie.net; style-src 'self'; script-src 'self'; "
+CSP = ("default-src 'self'; img-src 'self'; style-src 'self'; script-src 'self'; "
        "font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; "
        "object-src 'none'")
 
@@ -61,7 +61,7 @@ def build(modelos: Path | None = None) -> FastAPI:
         if "Cache-Control" not in resp.headers:
             # Todo se revalida (StaticFiles da ETag, así que cuesta poco): un app.js nuevo llega en cuanto se publica.
             # Solo imágenes y letras, que no cambian, se guardan un día.
-            fijo = request.url.path.startswith(("/imagenes_extra/", "/fonts/")) and resp.status_code == 200
+            fijo = request.url.path.startswith(("/imagenes_extra/", "/fonts/", "/img/")) and resp.status_code == 200
             resp.headers["Cache-Control"] = "public, max-age=86400" if fijo else "no-cache"
         return resp
 

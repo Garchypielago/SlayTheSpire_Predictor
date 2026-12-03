@@ -1,0 +1,1942 @@
+{
+ "cartas": {
+  "a-thousand-cuts": {
+   "archivo_wiki": "Green-AThousandCuts.png",
+   "nombre": "A Thousand Cuts"
+  },
+  "accuracy": {
+   "archivo_wiki": "Green-Accuracy.png",
+   "nombre": "Accuracy"
+  },
+  "acrobatics": {
+   "archivo_wiki": "Green-Acrobatics.png",
+   "nombre": "Acrobatics"
+  },
+  "adrenaline": {
+   "archivo_wiki": "Green-Adrenaline.png",
+   "nombre": "Adrenaline"
+  },
+  "after-image": {
+   "archivo_wiki": "Green-AfterImage.png",
+   "nombre": "After Image"
+  },
+  "aggregate": {
+   "archivo_wiki": "Blue-Aggregate.png",
+   "nombre": "Aggregate"
+  },
+  "alpha": {
+   "archivo_wiki": "Purple-Alpha.png",
+   "nombre": "Alpha"
+  },
+  "amplify": {
+   "archivo_wiki": "Blue-Amplify.png",
+   "nombre": "Amplify"
+  },
+  "apotheosis": {
+   "archivo_wiki": "Colorless-Apotheosis.png",
+   "nombre": "Apotheosis"
+  },
+  "armaments": {
+   "archivo_wiki": "Red-Armaments.png",
+   "nombre": "Armaments"
+  },
+  "ascendersbane": {
+   "archivo_wiki": "Curse-AscendersBane.png",
+   "nombre": "AscendersBane"
+  },
+  "backflip": {
+   "archivo_wiki": "Green-Backflip.png",
+   "nombre": "Backflip"
+  },
+  "backstab": {
+   "archivo_wiki": "Green-Backstab.png",
+   "nombre": "Backstab"
+  },
+  "ball-lightning": {
+   "archivo_wiki": "Blue-BallLightning.png",
+   "nombre": "Ball Lightning"
+  },
+  "bandage-up": {
+   "archivo_wiki": "Colorless-BandageUp.png",
+   "nombre": "Bandage Up"
+  },
+  "bane": {
+   "archivo_wiki": "Green-Bane.png",
+   "nombre": "Bane"
+  },
+  "barrage": {
+   "archivo_wiki": "Blue-Barrage.png",
+   "nombre": "Barrage"
+  },
+  "barricade": {
+   "archivo_wiki": "Red-Barricade.png",
+   "nombre": "Barricade"
+  },
+  "bash": {
+   "archivo_wiki": "Red-Bash.png",
+   "nombre": "Bash"
+  },
+  "battle-trance": {
+   "archivo_wiki": "Red-BattleTrance.png",
+   "nombre": "Battle Trance"
+  },
+  "battlehymn": {
+   "archivo_wiki": "Purple-BattleHymn.png",
+   "nombre": "BattleHymn"
+  },
+  "beam-cell": {
+   "archivo_wiki": "Blue-BeamCell.png",
+   "nombre": "Beam Cell"
+  },
+  "berserk": {
+   "archivo_wiki": "Red-Berserk.png",
+   "nombre": "Berserk"
+  },
+  "biased-cognition": {
+   "archivo_wiki": "Blue-BiasedCognition.png",
+   "nombre": "Biased Cognition"
+  },
+  "bite": {
+   "archivo_wiki": "Colorless-Bite.png",
+   "nombre": "Bite"
+  },
+  "blade-dance": {
+   "archivo_wiki": "Green-BladeDance.png",
+   "nombre": "Blade Dance"
+  },
+  "blasphemy": {
+   "archivo_wiki": "Purple-Blasphemy.png",
+   "nombre": "Blasphemy"
+  },
+  "blind": {
+   "archivo_wiki": "Colorless-Blind.png",
+   "nombre": "Blind"
+  },
+  "blizzard": {
+   "archivo_wiki": "Blue-Blizzard.png",
+   "nombre": "Blizzard"
+  },
+  "blood-for-blood": {
+   "archivo_wiki": "Red-BloodforBlood.png",
+   "nombre": "Blood for Blood"
+  },
+  "bloodletting": {
+   "archivo_wiki": "Red-Bloodletting.png",
+   "nombre": "Bloodletting"
+  },
+  "bludgeon": {
+   "archivo_wiki": "Red-Bludgeon.png",
+   "nombre": "Bludgeon"
+  },
+  "blur": {
+   "archivo_wiki": "Green-Blur.png",
+   "nombre": "Blur"
+  },
+  "body-slam": {
+   "archivo_wiki": "Red-BodySlam.png",
+   "nombre": "Body Slam"
+  },
+  "bootsequence": {
+   "archivo_wiki": "Blue-BootSequence.png",
+   "nombre": "BootSequence"
+  },
+  "bouncing-flask": {
+   "archivo_wiki": "Green-BouncingFlask.png",
+   "nombre": "Bouncing Flask"
+  },
+  "bowlingbash": {
+   "archivo_wiki": "Purple-BowlingBash.png",
+   "nombre": "BowlingBash"
+  },
+  "brilliance": {
+   "archivo_wiki": "Purple-Brilliance.png",
+   "nombre": "Brilliance"
+  },
+  "brutality": {
+   "archivo_wiki": "Red-Brutality.png",
+   "nombre": "Brutality"
+  },
+  "buffer": {
+   "archivo_wiki": "Blue-Buffer.png",
+   "nombre": "Buffer"
+  },
+  "bullet-time": {
+   "archivo_wiki": "Green-BulletTime.png",
+   "nombre": "Bullet Time"
+  },
+  "burst": {
+   "archivo_wiki": "Green-Burst.png",
+   "nombre": "Burst"
+  },
+  "calculated-gamble": {
+   "archivo_wiki": "Green-CalculatedGamble.png",
+   "nombre": "Calculated Gamble"
+  },
+  "caltrops": {
+   "archivo_wiki": "Green-Caltrops.png",
+   "nombre": "Caltrops"
+  },
+  "capacitor": {
+   "archivo_wiki": "Blue-Capacitor.png",
+   "nombre": "Capacitor"
+  },
+  "carnage": {
+   "archivo_wiki": "Red-Carnage.png",
+   "nombre": "Carnage"
+  },
+  "carvereality": {
+   "archivo_wiki": "Purple-CarveReality.png",
+   "nombre": "CarveReality"
+  },
+  "catalyst": {
+   "archivo_wiki": "Green-Catalyst.png",
+   "nombre": "Catalyst"
+  },
+  "chaos": {
+   "archivo_wiki": "Blue-Chaos.png",
+   "nombre": "Chaos"
+  },
+  "chill": {
+   "archivo_wiki": "Blue-Chill.png",
+   "nombre": "Chill"
+  },
+  "choke": {
+   "archivo_wiki": "Green-Choke.png",
+   "nombre": "Choke"
+  },
+  "chrysalis": {
+   "archivo_wiki": "Colorless-Chrysalis.png",
+   "nombre": "Chrysalis"
+  },
+  "clash": {
+   "archivo_wiki": "Red-Clash.png",
+   "nombre": "Clash"
+  },
+  "cleave": {
+   "archivo_wiki": "Red-Cleave.png",
+   "nombre": "Cleave"
+  },
+  "cloak-and-dagger": {
+   "archivo_wiki": "Green-CloakandDagger.png",
+   "nombre": "Cloak And Dagger"
+  },
+  "clothesline": {
+   "archivo_wiki": "Red-Clothesline.png",
+   "nombre": "Clothesline"
+  },
+  "clumsy": {
+   "archivo_wiki": "Curse-Clumsy.png",
+   "nombre": "Clumsy"
+  },
+  "cold-snap": {
+   "archivo_wiki": "Blue-ColdSnap.png",
+   "nombre": "Cold Snap"
+  },
+  "collect": {
+   "archivo_wiki": "Purple-Collect.png",
+   "nombre": "Collect"
+  },
+  "combust": {
+   "archivo_wiki": "Red-Combust.png",
+   "nombre": "Combust"
+  },
+  "compile-driver": {
+   "archivo_wiki": "Blue-CompileDriver.png",
+   "nombre": "Compile Driver"
+  },
+  "concentrate": {
+   "archivo_wiki": "Green-Concentrate.png",
+   "nombre": "Concentrate"
+  },
+  "conclude": {
+   "archivo_wiki": "Purple-Conclude.png",
+   "nombre": "Conclude"
+  },
+  "conjureblade": {
+   "archivo_wiki": "Purple-ConjureBlade.png",
+   "nombre": "ConjureBlade"
+  },
+  "consecrate": {
+   "archivo_wiki": "Purple-Consecrate.png",
+   "nombre": "Consecrate"
+  },
+  "consume": {
+   "archivo_wiki": "Blue-Consume.png",
+   "nombre": "Consume"
+  },
+  "coolheaded": {
+   "archivo_wiki": "Blue-Coolheaded.png",
+   "nombre": "Coolheaded"
+  },
+  "core-surge": {
+   "archivo_wiki": "Blue-CoreSurge.png",
+   "nombre": "Core Surge"
+  },
+  "corpse-explosion": {
+   "archivo_wiki": "Green-CorpseExplosion.png",
+   "nombre": "Corpse Explosion"
+  },
+  "corruption": {
+   "archivo_wiki": "Red-Corruption.png",
+   "nombre": "Corruption"
+  },
+  "creative-ai": {
+   "archivo_wiki": "Blue-CreativeAI.png",
+   "nombre": "Creative AI"
+  },
+  "crescendo": {
+   "archivo_wiki": "Purple-Crescendo.png",
+   "nombre": "Crescendo"
+  },
+  "crippling-poison": {
+   "archivo_wiki": "Green-CripplingCloud.png",
+   "nombre": "Crippling Poison"
+  },
+  "crushjoints": {
+   "archivo_wiki": "Purple-CrushJoints.png",
+   "nombre": "CrushJoints"
+  },
+  "cultistmask": {
+   "archivo_wiki": "CultistMask.png",
+   "nombre": "CultistMask"
+  },
+  "dagger-spray": {
+   "archivo_wiki": "Green-DaggerSpray.png",
+   "nombre": "Dagger Spray"
+  },
+  "dagger-throw": {
+   "archivo_wiki": "Green-DaggerThrow.png",
+   "nombre": "Dagger Throw"
+  },
+  "dark-embrace": {
+   "archivo_wiki": "Red-DarkEmbrace.png",
+   "nombre": "Dark Embrace"
+  },
+  "dark-shackles": {
+   "archivo_wiki": "Colorless-DarkShackles.png",
+   "nombre": "Dark Shackles"
+  },
+  "darkness": {
+   "archivo_wiki": "Blue-Darkness.png",
+   "nombre": "Darkness"
+  },
+  "dash": {
+   "archivo_wiki": "Green-Dash.png",
+   "nombre": "Dash"
+  },
+  "deadly-poison": {
+   "archivo_wiki": "Green-DeadlyPoison.png",
+   "nombre": "Deadly Poison"
+  },
+  "decay": {
+   "archivo_wiki": "Curse-Decay.png",
+   "nombre": "Decay"
+  },
+  "deceivereality": {
+   "archivo_wiki": "Purple-DeceiveReality.png",
+   "nombre": "DeceiveReality"
+  },
+  "deep-breath": {
+   "archivo_wiki": "Colorless-DeepBreath.png",
+   "nombre": "Deep Breath"
+  },
+  "defend-b": {
+   "archivo_wiki": "Blue-Defend.png",
+   "nombre": "Defend_B"
+  },
+  "defend-g": {
+   "archivo_wiki": "Green-Defend.png",
+   "nombre": "Defend_G"
+  },
+  "defend-p": {
+   "archivo_wiki": "Purple-Defend.png",
+   "nombre": "Defend_P"
+  },
+  "defend-r": {
+   "archivo_wiki": "Red-Defend.png",
+   "nombre": "Defend_R"
+  },
+  "deflect": {
+   "archivo_wiki": "Green-Deflect.png",
+   "nombre": "Deflect"
+  },
+  "defragment": {
+   "archivo_wiki": "Blue-Defragment.png",
+   "nombre": "Defragment"
+  },
+  "demon-form": {
+   "archivo_wiki": "Red-DemonForm.png",
+   "nombre": "Demon Form"
+  },
+  "deusexmachina": {
+   "archivo_wiki": "Purple-DeusExMachina.png",
+   "nombre": "DeusExMachina"
+  },
+  "devotion": {
+   "archivo_wiki": "Purple-Devotion.png",
+   "nombre": "Devotion"
+  },
+  "die-die-die": {
+   "archivo_wiki": "Green-DieDieDie.png",
+   "nombre": "Die Die Die"
+  },
+  "disarm": {
+   "archivo_wiki": "Red-Disarm.png",
+   "nombre": "Disarm"
+  },
+  "discovery": {
+   "archivo_wiki": "Colorless-Discovery.png",
+   "nombre": "Discovery"
+  },
+  "distraction": {
+   "archivo_wiki": "Green-Distraction.png",
+   "nombre": "Distraction"
+  },
+  "dodge-and-roll": {
+   "archivo_wiki": "Green-DodgeandRoll.png",
+   "nombre": "Dodge and Roll"
+  },
+  "doom-and-gloom": {
+   "archivo_wiki": "Blue-DoomandGloom.png",
+   "nombre": "Doom and Gloom"
+  },
+  "doppelganger": {
+   "archivo_wiki": "Green-Doppelganger.png",
+   "nombre": "Doppelganger"
+  },
+  "double-energy": {
+   "archivo_wiki": "Blue-DoubleEnergy.png",
+   "nombre": "Double Energy"
+  },
+  "double-tap": {
+   "archivo_wiki": "Red-DoubleTap.png",
+   "nombre": "Double Tap"
+  },
+  "doubt": {
+   "archivo_wiki": "Curse-Doubt.png",
+   "nombre": "Doubt"
+  },
+  "dramatic-entrance": {
+   "archivo_wiki": "Colorless-DramaticEntrance.png",
+   "nombre": "Dramatic Entrance"
+  },
+  "dropkick": {
+   "archivo_wiki": "Red-Dropkick.png",
+   "nombre": "Dropkick"
+  },
+  "dual-wield": {
+   "archivo_wiki": "Red-DualWield.png",
+   "nombre": "Dual Wield"
+  },
+  "dualcast": {
+   "archivo_wiki": "Blue-Dualcast.png",
+   "nombre": "Dualcast"
+  },
+  "echo-form": {
+   "archivo_wiki": "Blue-EchoForm.png",
+   "nombre": "Echo Form"
+  },
+  "electrodynamics": {
+   "archivo_wiki": "Blue-Electrodynamics.png",
+   "nombre": "Electrodynamics"
+  },
+  "emptybody": {
+   "archivo_wiki": "Purple-EmptyBody.png",
+   "nombre": "EmptyBody"
+  },
+  "emptyfist": {
+   "archivo_wiki": "Purple-EmptyFist.png",
+   "nombre": "EmptyFist"
+  },
+  "emptymind": {
+   "archivo_wiki": "Purple-EmptyMind.png",
+   "nombre": "EmptyMind"
+  },
+  "endless-agony": {
+   "archivo_wiki": "Green-EndlessAgony.png",
+   "nombre": "Endless Agony"
+  },
+  "enlightenment": {
+   "archivo_wiki": "Colorless-Enlightenment.png",
+   "nombre": "Enlightenment"
+  },
+  "entrench": {
+   "archivo_wiki": "Red-Entrench.png",
+   "nombre": "Entrench"
+  },
+  "envenom": {
+   "archivo_wiki": "Green-Envenom.png",
+   "nombre": "Envenom"
+  },
+  "eruption": {
+   "archivo_wiki": "Purple-Eruption.png",
+   "nombre": "Eruption"
+  },
+  "escape-plan": {
+   "archivo_wiki": "Green-EscapePlan.png",
+   "nombre": "Escape Plan"
+  },
+  "establishment": {
+   "archivo_wiki": "Purple-Establishment.png",
+   "nombre": "Establishment"
+  },
+  "evaluate": {
+   "archivo_wiki": "Purple-Evaluate.png",
+   "nombre": "Evaluate"
+  },
+  "eviscerate": {
+   "archivo_wiki": "Green-Eviscerate.png",
+   "nombre": "Eviscerate"
+  },
+  "evolve": {
+   "archivo_wiki": "Red-Evolve.png",
+   "nombre": "Evolve"
+  },
+  "exhume": {
+   "archivo_wiki": "Red-Exhume.png",
+   "nombre": "Exhume"
+  },
+  "expertise": {
+   "archivo_wiki": "Green-Expertise.png",
+   "nombre": "Expertise"
+  },
+  "fasting2": {
+   "archivo_wiki": "Purple-Fasting.png",
+   "nombre": "Fasting2"
+  },
+  "fearnoevil": {
+   "archivo_wiki": "Purple-FearNoEvil.png",
+   "nombre": "FearNoEvil"
+  },
+  "feed": {
+   "archivo_wiki": "Red-Feed.png",
+   "nombre": "Feed"
+  },
+  "feel-no-pain": {
+   "archivo_wiki": "Red-FeelNoPain.png",
+   "nombre": "Feel No Pain"
+  },
+  "fiend-fire": {
+   "archivo_wiki": "Red-FiendFire.png",
+   "nombre": "Fiend Fire"
+  },
+  "finesse": {
+   "archivo_wiki": "Colorless-Finesse.png",
+   "nombre": "Finesse"
+  },
+  "finisher": {
+   "archivo_wiki": "Green-Finisher.png",
+   "nombre": "Finisher"
+  },
+  "fire-breathing": {
+   "archivo_wiki": "Red-FireBreathing.png",
+   "nombre": "Fire Breathing"
+  },
+  "fission": {
+   "archivo_wiki": "Blue-Fission.png",
+   "nombre": "Fission"
+  },
+  "flame-barrier": {
+   "archivo_wiki": "Red-FlameBarrier.png",
+   "nombre": "Flame Barrier"
+  },
+  "flash-of-steel": {
+   "archivo_wiki": "Colorless-FlashofSteel.png",
+   "nombre": "Flash of Steel"
+  },
+  "flechettes": {
+   "archivo_wiki": "Green-Flechettes.png",
+   "nombre": "Flechettes"
+  },
+  "flex": {
+   "archivo_wiki": "Red-Flex.png",
+   "nombre": "Flex"
+  },
+  "flurryofblows": {
+   "archivo_wiki": "Purple-FlurryofBlows.png",
+   "nombre": "FlurryOfBlows"
+  },
+  "flying-knee": {
+   "archivo_wiki": "Green-FlyingKnee.png",
+   "nombre": "Flying Knee"
+  },
+  "flyingsleeves": {
+   "archivo_wiki": "Purple-FlyingSleeves.png",
+   "nombre": "FlyingSleeves"
+  },
+  "followup": {
+   "archivo_wiki": "Purple-Follow-Up.png",
+   "nombre": "FollowUp"
+  },
+  "footwork": {
+   "archivo_wiki": "Green-Footwork.png",
+   "nombre": "Footwork"
+  },
+  "force-field": {
+   "archivo_wiki": "Blue-ForceField.png",
+   "nombre": "Force Field"
+  },
+  "foreigninfluence": {
+   "archivo_wiki": "Purple-ForeignInfluence.png",
+   "nombre": "ForeignInfluence"
+  },
+  "forethought": {
+   "archivo_wiki": "Colorless-Forethought.png",
+   "nombre": "Forethought"
+  },
+  "fusion": {
+   "archivo_wiki": "Blue-Fusion.png",
+   "nombre": "Fusion"
+  },
+  "genetic-algorithm": {
+   "archivo_wiki": "Blue-GeneticAlgorithm.png",
+   "nombre": "Genetic Algorithm"
+  },
+  "ghostly-armor": {
+   "archivo_wiki": "Red-GhostlyArmor.png",
+   "nombre": "Ghostly Armor"
+  },
+  "glacier": {
+   "archivo_wiki": "Blue-Glacier.png",
+   "nombre": "Glacier"
+  },
+  "glass-knife": {
+   "archivo_wiki": "Green-GlassKnife.png",
+   "nombre": "Glass Knife"
+  },
+  "go-for-the-eyes": {
+   "archivo_wiki": "Blue-GofortheEyes.png",
+   "nombre": "Go for the Eyes"
+  },
+  "good-instincts": {
+   "archivo_wiki": "Colorless-GoodInstincts.png",
+   "nombre": "Good Instincts"
+  },
+  "grand-finale": {
+   "archivo_wiki": "Green-GrandFinale.png",
+   "nombre": "Grand Finale"
+  },
+  "halt": {
+   "archivo_wiki": "Purple-Halt.png",
+   "nombre": "Halt"
+  },
+  "handofgreed": {
+   "archivo_wiki": "Colorless-HandofGreed.png",
+   "nombre": "HandOfGreed"
+  },
+  "havoc": {
+   "archivo_wiki": "Red-Havoc.png",
+   "nombre": "Havoc"
+  },
+  "headbutt": {
+   "archivo_wiki": "Red-Headbutt.png",
+   "nombre": "Headbutt"
+  },
+  "heatsinks": {
+   "archivo_wiki": "Blue-Heatsinks.png",
+   "nombre": "Heatsinks"
+  },
+  "heavy-blade": {
+   "archivo_wiki": "Red-HeavyBlade.png",
+   "nombre": "Heavy Blade"
+  },
+  "heel-hook": {
+   "archivo_wiki": "Green-HeelHook.png",
+   "nombre": "Heel Hook"
+  },
+  "hello-world": {
+   "archivo_wiki": "Blue-HelloWorld.png",
+   "nombre": "Hello World"
+  },
+  "hemokinesis": {
+   "archivo_wiki": "Red-Hemokinesis.png",
+   "nombre": "Hemokinesis"
+  },
+  "hologram": {
+   "archivo_wiki": "Blue-Hologram.png",
+   "nombre": "Hologram"
+  },
+  "hyperbeam": {
+   "archivo_wiki": "Blue-Hyperbeam.png",
+   "nombre": "Hyperbeam"
+  },
+  "immolate": {
+   "archivo_wiki": "Red-Immolate.png",
+   "nombre": "Immolate"
+  },
+  "impatience": {
+   "archivo_wiki": "Colorless-Impatience.png",
+   "nombre": "Impatience"
+  },
+  "impervious": {
+   "archivo_wiki": "Red-Impervious.png",
+   "nombre": "Impervious"
+  },
+  "indignation": {
+   "archivo_wiki": "Purple-Indignation.png",
+   "nombre": "Indignation"
+  },
+  "infernal-blade": {
+   "archivo_wiki": "Red-InfernalBlade.png",
+   "nombre": "Infernal Blade"
+  },
+  "infinite-blades": {
+   "archivo_wiki": "Green-InfiniteBlades.png",
+   "nombre": "Infinite Blades"
+  },
+  "inflame": {
+   "archivo_wiki": "Red-Inflame.png",
+   "nombre": "Inflame"
+  },
+  "injury": {
+   "archivo_wiki": "Curse-Injury.png",
+   "nombre": "Injury"
+  },
+  "innerpeace": {
+   "archivo_wiki": "Purple-InnerPeace.png",
+   "nombre": "InnerPeace"
+  },
+  "intimidate": {
+   "archivo_wiki": "Red-Intimidate.png",
+   "nombre": "Intimidate"
+  },
+  "iron-wave": {
+   "archivo_wiki": "Red-IronWave.png",
+   "nombre": "Iron Wave"
+  },
+  "j-a-x": {
+   "archivo_wiki": "Colorless-J.A.X..png",
+   "nombre": "J.A.X."
+  },
+  "jack-of-all-trades": {
+   "archivo_wiki": "Colorless-JackofAllTrades.png",
+   "nombre": "Jack Of All Trades"
+  },
+  "juggernaut": {
+   "archivo_wiki": "Red-Juggernaut.png",
+   "nombre": "Juggernaut"
+  },
+  "justlucky": {
+   "archivo_wiki": "Purple-JustLucky.png",
+   "nombre": "JustLucky"
+  },
+  "leap": {
+   "archivo_wiki": "Blue-Leap.png",
+   "nombre": "Leap"
+  },
+  "lessonlearned": {
+   "archivo_wiki": "Purple-LessonLearned.png",
+   "nombre": "LessonLearned"
+  },
+  "likewater": {
+   "archivo_wiki": "Purple-LikeWater.png",
+   "nombre": "LikeWater"
+  },
+  "limit-break": {
+   "archivo_wiki": "Red-LimitBreak.png",
+   "nombre": "Limit Break"
+  },
+  "loop": {
+   "archivo_wiki": "Blue-Loop.png",
+   "nombre": "Loop"
+  },
+  "machine-learning": {
+   "archivo_wiki": "Blue-MachineLearning.png",
+   "nombre": "Machine Learning"
+  },
+  "madness": {
+   "archivo_wiki": "Colorless-Madness.png",
+   "nombre": "Madness"
+  },
+  "magnetism": {
+   "archivo_wiki": "Colorless-Magnetism.png",
+   "nombre": "Magnetism"
+  },
+  "malaise": {
+   "archivo_wiki": "Green-Malaise.png",
+   "nombre": "Malaise"
+  },
+  "masterful-stab": {
+   "archivo_wiki": "Green-MasterfulStab.png",
+   "nombre": "Masterful Stab"
+  },
+  "masterreality": {
+   "archivo_wiki": "Purple-MasterReality.png",
+   "nombre": "MasterReality"
+  },
+  "mayhem": {
+   "archivo_wiki": "Colorless-Mayhem.png",
+   "nombre": "Mayhem"
+  },
+  "meditate": {
+   "archivo_wiki": "Purple-Meditate.png",
+   "nombre": "Meditate"
+  },
+  "melter": {
+   "archivo_wiki": "Blue-Melter.png",
+   "nombre": "Melter"
+  },
+  "mentalfortress": {
+   "archivo_wiki": "Purple-MentalFortress.png",
+   "nombre": "MentalFortress"
+  },
+  "metallicize": {
+   "archivo_wiki": "Red-Metallicize.png",
+   "nombre": "Metallicize"
+  },
+  "metamorphosis": {
+   "archivo_wiki": "Colorless-Metamorphosis.png",
+   "nombre": "Metamorphosis"
+  },
+  "meteor-strike": {
+   "archivo_wiki": "Blue-MeteorStrike.png",
+   "nombre": "Meteor Strike"
+  },
+  "mind-blast": {
+   "archivo_wiki": "Colorless-MindBlast.png",
+   "nombre": "Mind Blast"
+  },
+  "multi-cast": {
+   "archivo_wiki": "Blue-Multi-Cast.png",
+   "nombre": "Multi-Cast"
+  },
+  "necronomicon": {
+   "archivo_wiki": "Curse-Necronomicurse.png",
+   "nombre": "Necronomicon"
+  },
+  "neutralize": {
+   "archivo_wiki": "Green-Neutralize.png",
+   "nombre": "Neutralize"
+  },
+  "night-terror": {
+   "archivo_wiki": "Green-Nightmare.png",
+   "nombre": "Night Terror"
+  },
+  "nirvana": {
+   "archivo_wiki": "Purple-Nirvana.png",
+   "nombre": "Nirvana"
+  },
+  "normality": {
+   "archivo_wiki": "Curse-Normality.png",
+   "nombre": "Normality"
+  },
+  "noxious-fumes": {
+   "archivo_wiki": "Green-NoxiousFumes.png",
+   "nombre": "Noxious Fumes"
+  },
+  "offering": {
+   "archivo_wiki": "Red-Offering.png",
+   "nombre": "Offering"
+  },
+  "omniscience": {
+   "archivo_wiki": "Purple-Omniscience.png",
+   "nombre": "Omniscience"
+  },
+  "outmaneuver": {
+   "archivo_wiki": "Green-Outmaneuver.png",
+   "nombre": "Outmaneuver"
+  },
+  "pain": {
+   "archivo_wiki": "Curse-Pain.png",
+   "nombre": "Pain"
+  },
+  "panacea": {
+   "archivo_wiki": "Colorless-Panacea.png",
+   "nombre": "Panacea"
+  },
+  "panache": {
+   "archivo_wiki": "Colorless-Panache.png",
+   "nombre": "Panache"
+  },
+  "panicbutton": {
+   "archivo_wiki": "Colorless-PanicButton.png",
+   "nombre": "PanicButton"
+  },
+  "parasite": {
+   "archivo_wiki": "Curse-Parasite.png",
+   "nombre": "Parasite"
+  },
+  "perfected-strike": {
+   "archivo_wiki": "Red-PerfectedStrike.png",
+   "nombre": "Perfected Strike"
+  },
+  "perseverance": {
+   "archivo_wiki": "Purple-Perseverance.png",
+   "nombre": "Perseverance"
+  },
+  "phantasmal-killer": {
+   "archivo_wiki": "Green-PhantasmalKiller.png",
+   "nombre": "Phantasmal Killer"
+  },
+  "piercingwail": {
+   "archivo_wiki": "Green-PiercingWail.png",
+   "nombre": "PiercingWail"
+  },
+  "poisoned-stab": {
+   "archivo_wiki": "Green-PoisonedStab.png",
+   "nombre": "Poisoned Stab"
+  },
+  "pommel-strike": {
+   "archivo_wiki": "Red-PommelStrike.png",
+   "nombre": "Pommel Strike"
+  },
+  "power-through": {
+   "archivo_wiki": "Red-PowerThrough.png",
+   "nombre": "Power Through"
+  },
+  "pray": {
+   "archivo_wiki": "Purple-Pray.png",
+   "nombre": "Pray"
+  },
+  "predator": {
+   "archivo_wiki": "Green-Predator.png",
+   "nombre": "Predator"
+  },
+  "prepared": {
+   "archivo_wiki": "Green-Prepared.png",
+   "nombre": "Prepared"
+  },
+  "prostrate": {
+   "archivo_wiki": "Purple-Prostrate.png",
+   "nombre": "Prostrate"
+  },
+  "protect": {
+   "archivo_wiki": "Purple-Protect.png",
+   "nombre": "Protect"
+  },
+  "pummel": {
+   "archivo_wiki": "Red-Pummel.png",
+   "nombre": "Pummel"
+  },
+  "purity": {
+   "archivo_wiki": "Colorless-Purity.png",
+   "nombre": "Purity"
+  },
+  "quick-slash": {
+   "archivo_wiki": "Green-QuickSlash.png",
+   "nombre": "Quick Slash"
+  },
+  "rage": {
+   "archivo_wiki": "Red-Rage.png",
+   "nombre": "Rage"
+  },
+  "ragnarok": {
+   "archivo_wiki": "Purple-Ragnarok.png",
+   "nombre": "Ragnarok"
+  },
+  "rainbow": {
+   "archivo_wiki": "Blue-Rainbow.png",
+   "nombre": "Rainbow"
+  },
+  "rampage": {
+   "archivo_wiki": "Red-Rampage.png",
+   "nombre": "Rampage"
+  },
+  "reachheaven": {
+   "archivo_wiki": "Purple-ReachHeaven.png",
+   "nombre": "ReachHeaven"
+  },
+  "reaper": {
+   "archivo_wiki": "Red-Reaper.png",
+   "nombre": "Reaper"
+  },
+  "reboot": {
+   "archivo_wiki": "Blue-Reboot.png",
+   "nombre": "Reboot"
+  },
+  "rebound": {
+   "archivo_wiki": "Blue-Rebound.png",
+   "nombre": "Rebound"
+  },
+  "reckless-charge": {
+   "archivo_wiki": "Red-RecklessCharge.png",
+   "nombre": "Reckless Charge"
+  },
+  "recycle": {
+   "archivo_wiki": "Blue-Recycle.png",
+   "nombre": "Recycle"
+  },
+  "reflex": {
+   "archivo_wiki": "Green-Reflex.png",
+   "nombre": "Reflex"
+  },
+  "regret": {
+   "archivo_wiki": "Curse-Regret.png",
+   "nombre": "Regret"
+  },
+  "reinforced-body": {
+   "archivo_wiki": "Blue-ReinforcedBody.png",
+   "nombre": "Reinforced Body"
+  },
+  "reprogram": {
+   "archivo_wiki": "Blue-Reprogram.png",
+   "nombre": "Reprogram"
+  },
+  "riddle-with-holes": {
+   "archivo_wiki": "Green-RiddlewithHoles.png",
+   "nombre": "Riddle With Holes"
+  },
+  "rip-and-tear": {
+   "archivo_wiki": "Blue-RipandTear.png",
+   "nombre": "Rip and Tear"
+  },
+  "rupture": {
+   "archivo_wiki": "Red-Rupture.png",
+   "nombre": "Rupture"
+  },
+  "sadistic-nature": {
+   "archivo_wiki": "Colorless-SadisticNature.png",
+   "nombre": "Sadistic Nature"
+  },
+  "sanctity": {
+   "archivo_wiki": "Purple-Sanctity.png",
+   "nombre": "Sanctity"
+  },
+  "sandsoftime": {
+   "archivo_wiki": "Purple-SandsofTime.png",
+   "nombre": "SandsOfTime"
+  },
+  "sashwhip": {
+   "archivo_wiki": "Purple-SashWhip.png",
+   "nombre": "SashWhip"
+  },
+  "scrape": {
+   "archivo_wiki": "Blue-Scrape.png",
+   "nombre": "Scrape"
+  },
+  "scrawl": {
+   "archivo_wiki": "Purple-Scrawl.png",
+   "nombre": "Scrawl"
+  },
+  "searing-blow": {
+   "archivo_wiki": "Red-SearingBlow.png",
+   "nombre": "Searing Blow"
+  },
+  "second-wind": {
+   "archivo_wiki": "Red-SecondWind.png",
+   "nombre": "Second Wind"
+  },
+  "secret-technique": {
+   "archivo_wiki": "Colorless-SecretTechnique.png",
+   "nombre": "Secret Technique"
+  },
+  "secret-weapon": {
+   "archivo_wiki": "Colorless-SecretWeapon.png",
+   "nombre": "Secret Weapon"
+  },
+  "seeing-red": {
+   "archivo_wiki": "Red-SeeingRed.png",
+   "nombre": "Seeing Red"
+  },
+  "seek": {
+   "archivo_wiki": "Blue-Seek.png",
+   "nombre": "Seek"
+  },
+  "self-repair": {
+   "archivo_wiki": "Blue-SelfRepair.png",
+   "nombre": "Self Repair"
+  },
+  "sentinel": {
+   "archivo_wiki": "Red-Sentinel.png",
+   "nombre": "Sentinel"
+  },
+  "setup": {
+   "archivo_wiki": "Green-Setup.png",
+   "nombre": "Setup"
+  },
+  "sever-soul": {
+   "archivo_wiki": "Red-SeverSoul.png",
+   "nombre": "Sever Soul"
+  },
+  "shame": {
+   "archivo_wiki": "Curse-Shame.png",
+   "nombre": "Shame"
+  },
+  "shockwave": {
+   "archivo_wiki": "Red-Shockwave.png",
+   "nombre": "Shockwave"
+  },
+  "shrug-it-off": {
+   "archivo_wiki": "Red-ShrugItOff.png",
+   "nombre": "Shrug It Off"
+  },
+  "signaturemove": {
+   "archivo_wiki": "Purple-SignatureMove.png",
+   "nombre": "SignatureMove"
+  },
+  "skewer": {
+   "archivo_wiki": "Green-Skewer.png",
+   "nombre": "Skewer"
+  },
+  "skim": {
+   "archivo_wiki": "Blue-Skim.png",
+   "nombre": "Skim"
+  },
+  "slice": {
+   "archivo_wiki": "Green-Slice.png",
+   "nombre": "Slice"
+  },
+  "spiritshield": {
+   "archivo_wiki": "Purple-SpiritShield.png",
+   "nombre": "SpiritShield"
+  },
+  "spot-weakness": {
+   "archivo_wiki": "Red-SpotWeakness.png",
+   "nombre": "Spot Weakness"
+  },
+  "stack": {
+   "archivo_wiki": "Blue-Stack.png",
+   "nombre": "Stack"
+  },
+  "static-discharge": {
+   "archivo_wiki": "Blue-StaticDischarge.png",
+   "nombre": "Static Discharge"
+  },
+  "storm": {
+   "archivo_wiki": "Blue-Storm.png",
+   "nombre": "Storm"
+  },
+  "storm-of-steel": {
+   "archivo_wiki": "Green-StormofSteel.png",
+   "nombre": "Storm of Steel"
+  },
+  "streamline": {
+   "archivo_wiki": "Blue-Streamline.png",
+   "nombre": "Streamline"
+  },
+  "strike-b": {
+   "archivo_wiki": "Blue-Strike.png",
+   "nombre": "Strike_B"
+  },
+  "strike-g": {
+   "archivo_wiki": "Green-Strike.png",
+   "nombre": "Strike_G"
+  },
+  "strike-p": {
+   "archivo_wiki": "Purple-Strike.png",
+   "nombre": "Strike_P"
+  },
+  "strike-r": {
+   "archivo_wiki": "Red-Strike.png",
+   "nombre": "Strike_R"
+  },
+  "study": {
+   "archivo_wiki": "Purple-Study.png",
+   "nombre": "Study"
+  },
+  "sucker-punch": {
+   "archivo_wiki": "Green-SuckerPunch.png",
+   "nombre": "Sucker Punch"
+  },
+  "sunder": {
+   "archivo_wiki": "Blue-Sunder.png",
+   "nombre": "Sunder"
+  },
+  "survivor": {
+   "archivo_wiki": "Green-Survivor.png",
+   "nombre": "Survivor"
+  },
+  "sweeping-beam": {
+   "archivo_wiki": "Blue-SweepingBeam.png",
+   "nombre": "Sweeping Beam"
+  },
+  "swift-strike": {
+   "archivo_wiki": "Colorless-SwiftStrike.png",
+   "nombre": "Swift Strike"
+  },
+  "swivel": {
+   "archivo_wiki": "Purple-Swivel.png",
+   "nombre": "Swivel"
+  },
+  "sword-boomerang": {
+   "archivo_wiki": "Red-SwordBoomerang.png",
+   "nombre": "Sword Boomerang"
+  },
+  "tactician": {
+   "archivo_wiki": "Green-Tactician.png",
+   "nombre": "Tactician"
+  },
+  "talktothehand": {
+   "archivo_wiki": "Purple-TalktotheHand.png",
+   "nombre": "TalkToTheHand"
+  },
+  "tantrum": {
+   "archivo_wiki": "Purple-Tantrum.png",
+   "nombre": "Tantrum"
+  },
+  "tempest": {
+   "archivo_wiki": "Blue-Tempest.png",
+   "nombre": "Tempest"
+  },
+  "terror": {
+   "archivo_wiki": "Green-Terror.png",
+   "nombre": "Terror"
+  },
+  "the-bomb": {
+   "archivo_wiki": "Colorless-TheBomb.png",
+   "nombre": "The Bomb"
+  },
+  "thinking-ahead": {
+   "archivo_wiki": "Colorless-ThinkingAhead.png",
+   "nombre": "Thinking Ahead"
+  },
+  "thunder-strike": {
+   "archivo_wiki": "Blue-ThunderStrike.png",
+   "nombre": "Thunder Strike"
+  },
+  "thunderclap": {
+   "archivo_wiki": "Red-Thunderclap.png",
+   "nombre": "Thunderclap"
+  },
+  "tools-of-the-trade": {
+   "archivo_wiki": "Green-ToolsoftheTrade.png",
+   "nombre": "Tools of the Trade"
+  },
+  "transmutation": {
+   "archivo_wiki": "Colorless-Transmutation.png",
+   "nombre": "Transmutation"
+  },
+  "trip": {
+   "archivo_wiki": "Colorless-Trip.png",
+   "nombre": "Trip"
+  },
+  "true-grit": {
+   "archivo_wiki": "Red-TrueGrit.png",
+   "nombre": "True Grit"
+  },
+  "twin-strike": {
+   "archivo_wiki": "Red-TwinStrike.png",
+   "nombre": "Twin Strike"
+  },
+  "unload": {
+   "archivo_wiki": "Green-Unload.png",
+   "nombre": "Unload"
+  },
+  "uppercut": {
+   "archivo_wiki": "Red-Uppercut.png",
+   "nombre": "Uppercut"
+  },
+  "vault": {
+   "archivo_wiki": "Purple-Vault.png",
+   "nombre": "Vault"
+  },
+  "vigilance": {
+   "archivo_wiki": "Purple-Vigilance.png",
+   "nombre": "Vigilance"
+  },
+  "violence": {
+   "archivo_wiki": "Colorless-Violence.png",
+   "nombre": "Violence"
+  },
+  "wallop": {
+   "archivo_wiki": "Purple-Wallop.png",
+   "nombre": "Wallop"
+  },
+  "warcry": {
+   "archivo_wiki": "Red-Warcry.png",
+   "nombre": "Warcry"
+  },
+  "waveofthehand": {
+   "archivo_wiki": "Purple-WaveoftheHand.png",
+   "nombre": "WaveOfTheHand"
+  },
+  "weave": {
+   "archivo_wiki": "Purple-Weave.png",
+   "nombre": "Weave"
+  },
+  "well-laid-plans": {
+   "archivo_wiki": "Green-Well-LaidPlans.png",
+   "nombre": "Well Laid Plans"
+  },
+  "wheelkick": {
+   "archivo_wiki": "Purple-WheelKick.png",
+   "nombre": "WheelKick"
+  },
+  "whirlwind": {
+   "archivo_wiki": "Red-Whirlwind.png",
+   "nombre": "Whirlwind"
+  },
+  "white-noise": {
+   "archivo_wiki": "Blue-WhiteNoise.png",
+   "nombre": "White Noise"
+  },
+  "wild-strike": {
+   "archivo_wiki": "Red-WildStrike.png",
+   "nombre": "Wild Strike"
+  },
+  "windmillstrike": {
+   "archivo_wiki": "Purple-WindmillStrike.png",
+   "nombre": "WindmillStrike"
+  },
+  "wish": {
+   "archivo_wiki": "Purple-Wish.png",
+   "nombre": "Wish"
+  },
+  "worship": {
+   "archivo_wiki": "Purple-Worship.png",
+   "nombre": "Worship"
+  },
+  "wraith-form-v2": {
+   "archivo_wiki": "Green-WraithForm.png",
+   "nombre": "Wraith Form v2"
+  },
+  "wreathofflame": {
+   "archivo_wiki": "Purple-WreathofFlame.png",
+   "nombre": "WreathOfFlame"
+  },
+  "writhe": {
+   "archivo_wiki": "Curse-Writhe.png",
+   "nombre": "Writhe"
+  },
+  "zap": {
+   "archivo_wiki": "Blue-Zap.png",
+   "nombre": "Zap"
+  }
+ },
+ "reliquias": {
+  "akabeko": {
+   "archivo_wiki": "Akabeko.png",
+   "nombre": "Akabeko"
+  },
+  "anchor": {
+   "archivo_wiki": "Anchor.png",
+   "nombre": "Anchor"
+  },
+  "ancient-tea-set": {
+   "archivo_wiki": "AncientTeaSet.png",
+   "nombre": "Ancient Tea Set"
+  },
+  "art-of-war": {
+   "archivo_wiki": "ArtofWar.png",
+   "nombre": "Art of War"
+  },
+  "bag-of-marbles": {
+   "archivo_wiki": "BagofMarbles.png",
+   "nombre": "Bag of Marbles"
+  },
+  "bag-of-preparation": {
+   "archivo_wiki": "BagofPreparation.png",
+   "nombre": "Bag of Preparation"
+  },
+  "bird-faced-urn": {
+   "archivo_wiki": "BirdFacedUrn.png",
+   "nombre": "Bird Faced Urn"
+  },
+  "black-blood": {
+   "archivo_wiki": "BlackBlood.png",
+   "nombre": "Black Blood"
+  },
+  "black-star": {
+   "archivo_wiki": "BlackStar.png",
+   "nombre": "Black Star"
+  },
+  "blood-vial": {
+   "archivo_wiki": "BloodVial.png",
+   "nombre": "Blood Vial"
+  },
+  "bloody-idol": {
+   "archivo_wiki": "BloodyIdol.png",
+   "nombre": "Bloody Idol"
+  },
+  "blue-candle": {
+   "archivo_wiki": "BlueCandle.png",
+   "nombre": "Blue Candle"
+  },
+  "bottled-flame": {
+   "archivo_wiki": "BottledFlame.png",
+   "nombre": "Bottled Flame"
+  },
+  "bottled-lightning": {
+   "archivo_wiki": "BottledLightning.png",
+   "nombre": "Bottled Lightning"
+  },
+  "bottled-tornado": {
+   "archivo_wiki": "BottledTornado.png",
+   "nombre": "Bottled Tornado"
+  },
+  "brimstone": {
+   "archivo_wiki": "Brimstone.png",
+   "nombre": "Brimstone"
+  },
+  "bronze-scales": {
+   "archivo_wiki": "BronzeScales.png",
+   "nombre": "Bronze Scales"
+  },
+  "burning-blood": {
+   "archivo_wiki": "BurningBlood.png",
+   "nombre": "Burning Blood"
+  },
+  "busted-crown": {
+   "archivo_wiki": "BustedCrown.png",
+   "nombre": "Busted Crown"
+  },
+  "calipers": {
+   "archivo_wiki": "Calipers.png",
+   "nombre": "Calipers"
+  },
+  "calling-bell": {
+   "archivo_wiki": "CallingBell.png",
+   "nombre": "Calling Bell"
+  },
+  "captainswheel": {
+   "archivo_wiki": "CaptainsWheel.png",
+   "nombre": "CaptainsWheel"
+  },
+  "cauldron": {
+   "archivo_wiki": "Cauldron.png",
+   "nombre": "Cauldron"
+  },
+  "centennial-puzzle": {
+   "archivo_wiki": "CentennialPuzzle.png",
+   "nombre": "Centennial Puzzle"
+  },
+  "ceramicfish": {
+   "archivo_wiki": "CeramicFish.png",
+   "nombre": "CeramicFish"
+  },
+  "champion-belt": {
+   "archivo_wiki": "ChampionBelt.png",
+   "nombre": "Champion Belt"
+  },
+  "charon-s-ashes": {
+   "archivo_wiki": "CharonsAshes.png",
+   "nombre": "Charon's Ashes"
+  },
+  "chemical-x": {
+   "archivo_wiki": "ChemicalX.png",
+   "nombre": "Chemical X"
+  },
+  "cloakclasp": {
+   "archivo_wiki": "CloakClasp.png",
+   "nombre": "CloakClasp"
+  },
+  "clockworksouvenir": {
+   "archivo_wiki": "ClockworkSouvenir.png",
+   "nombre": "ClockworkSouvenir"
+  },
+  "coffee-dripper": {
+   "archivo_wiki": "CoffeeDripper.png",
+   "nombre": "Coffee Dripper"
+  },
+  "cracked-core": {
+   "archivo_wiki": "CrackedCore.png",
+   "nombre": "Cracked Core"
+  },
+  "cursed-key": {
+   "archivo_wiki": "CursedKey.png",
+   "nombre": "Cursed Key"
+  },
+  "damaru": {
+   "archivo_wiki": "Damaru.png",
+   "nombre": "Damaru"
+  },
+  "darkstone-periapt": {
+   "archivo_wiki": "DarkstonePeriapt.png",
+   "nombre": "Darkstone Periapt"
+  },
+  "datadisk": {
+   "archivo_wiki": "DataDisk.png",
+   "nombre": "DataDisk"
+  },
+  "dead-branch": {
+   "archivo_wiki": "DeadBranch.png",
+   "nombre": "Dead Branch"
+  },
+  "dream-catcher": {
+   "archivo_wiki": "DreamCatcher.png",
+   "nombre": "Dream Catcher"
+  },
+  "du-vu-doll": {
+   "archivo_wiki": "Du-VuDoll.png",
+   "nombre": "Du-Vu Doll"
+  },
+  "ectoplasm": {
+   "archivo_wiki": "Ectoplasm.png",
+   "nombre": "Ectoplasm"
+  },
+  "emotion-chip": {
+   "archivo_wiki": "EmotionChip.png",
+   "nombre": "Emotion Chip"
+  },
+  "empty-cage": {
+   "archivo_wiki": "EmptyCage.png",
+   "nombre": "Empty Cage"
+  },
+  "enchiridion": {
+   "archivo_wiki": "Enchiridion.png",
+   "nombre": "Enchiridion"
+  },
+  "eternal-feather": {
+   "archivo_wiki": "EternalFeather.png",
+   "nombre": "Eternal Feather"
+  },
+  "faceofcleric": {
+   "archivo_wiki": "FaceOfCleric.png",
+   "nombre": "FaceOfCleric"
+  },
+  "fossilizedhelix": {
+   "archivo_wiki": "FossilizedHelix.png",
+   "nombre": "FossilizedHelix"
+  },
+  "frozencore": {
+   "archivo_wiki": "FrozenCore.png",
+   "nombre": "FrozenCore"
+  },
+  "fusion-hammer": {
+   "archivo_wiki": "FusionHammer.png",
+   "nombre": "Fusion Hammer"
+  },
+  "gambling-chip": {
+   "archivo_wiki": "GamblingChip.png",
+   "nombre": "Gambling Chip"
+  },
+  "ginger": {
+   "archivo_wiki": "Ginger.png",
+   "nombre": "Ginger"
+  },
+  "girya": {
+   "archivo_wiki": "Girya.png",
+   "nombre": "Girya"
+  },
+  "golden-eye": {
+   "archivo_wiki": "GoldenEye.png",
+   "nombre": "Golden Eye"
+  },
+  "golden-idol": {
+   "archivo_wiki": "GoldenIdol.png",
+   "nombre": "Golden Idol"
+  },
+  "gremlinmask": {
+   "archivo_wiki": "GremlinMask.png",
+   "nombre": "GremlinMask"
+  },
+  "handdrill": {
+   "archivo_wiki": "HandDrill.png",
+   "nombre": "HandDrill"
+  },
+  "happy-flower": {
+   "archivo_wiki": "HappyFlower.png",
+   "nombre": "Happy Flower"
+  },
+  "horncleat": {
+   "archivo_wiki": "HornCleat.png",
+   "nombre": "HornCleat"
+  },
+  "hoveringkite": {
+   "archivo_wiki": "HoveringKite.png",
+   "nombre": "HoveringKite"
+  },
+  "ice-cream": {
+   "archivo_wiki": "IceCream.png",
+   "nombre": "Ice Cream"
+  },
+  "incense-burner": {
+   "archivo_wiki": "IncenseBurner.png",
+   "nombre": "Incense Burner"
+  },
+  "inkbottle": {
+   "archivo_wiki": "InkBottle.png",
+   "nombre": "InkBottle"
+  },
+  "inserter": {
+   "archivo_wiki": "Inserter.png",
+   "nombre": "Inserter"
+  },
+  "kunai": {
+   "archivo_wiki": "Kunai.png",
+   "nombre": "Kunai"
+  },
+  "lantern": {
+   "archivo_wiki": "Lantern.png",
+   "nombre": "Lantern"
+  },
+  "lee-s-waffle": {
+   "archivo_wiki": "LeesWaffle.png",
+   "nombre": "Lee's Waffle"
+  },
+  "letter-opener": {
+   "archivo_wiki": "LetterOpener.png",
+   "nombre": "Letter Opener"
+  },
+  "lizard-tail": {
+   "archivo_wiki": "LizardTail.png",
+   "nombre": "Lizard Tail"
+  },
+  "magic-flower": {
+   "archivo_wiki": "MagicFlower.png",
+   "nombre": "Magic Flower"
+  },
+  "mango": {
+   "archivo_wiki": "Mango.png",
+   "nombre": "Mango"
+  },
+  "mark-of-pain": {
+   "archivo_wiki": "MarkofPain.png",
+   "nombre": "Mark of Pain"
+  },
+  "mark-of-the-bloom": {
+   "archivo_wiki": "MarkoftheBloom.png",
+   "nombre": "Mark of the Bloom"
+  },
+  "matryoshka": {
+   "archivo_wiki": "Matryoshka.png",
+   "nombre": "Matryoshka"
+  },
+  "maw-bank": {
+   "archivo_wiki": "MawBank.png",
+   "nombre": "Maw Bank"
+  },
+  "mealticket": {
+   "archivo_wiki": "MealTicket.png",
+   "nombre": "MealTicket"
+  },
+  "meat-on-the-bone": {
+   "archivo_wiki": "MeatontheBone.png",
+   "nombre": "Meat on the Bone"
+  },
+  "medical-kit": {
+   "archivo_wiki": "MedicalKit.png",
+   "nombre": "Medical Kit"
+  },
+  "melange": {
+   "archivo_wiki": "Melange.png",
+   "nombre": "Melange"
+  },
+  "membership-card": {
+   "archivo_wiki": "MembershipCard.png",
+   "nombre": "Membership Card"
+  },
+  "mercury-hourglass": {
+   "archivo_wiki": "MercuryHourglass.png",
+   "nombre": "Mercury Hourglass"
+  },
+  "molten-egg-2": {
+   "archivo_wiki": "MoltenEgg2.png",
+   "nombre": "Molten Egg 2"
+  },
+  "mummified-hand": {
+   "archivo_wiki": "MummifiedHand.png",
+   "nombre": "Mummified Hand"
+  },
+  "mutagenicstrength": {
+   "archivo_wiki": "MutagenicStrength.png",
+   "nombre": "MutagenicStrength"
+  },
+  "neowsblessing": {
+   "archivo_wiki": "NeowsBlessing.png",
+   "nombre": "NeowsBlessing"
+  },
+  "nilry-s-codex": {
+   "archivo_wiki": "NilrysCodex.png",
+   "nombre": "Nilry's Codex"
+  },
+  "ninja-scroll": {
+   "archivo_wiki": "NinjaScroll.png",
+   "nombre": "Ninja Scroll"
+  },
+  "nuclear-battery": {
+   "archivo_wiki": "NuclearBattery.png",
+   "nombre": "Nuclear Battery"
+  },
+  "nunchaku": {
+   "archivo_wiki": "Nunchaku.png",
+   "nombre": "Nunchaku"
+  },
+  "odd-mushroom": {
+   "archivo_wiki": "OddMushroom.png",
+   "nombre": "Odd Mushroom"
+  },
+  "oddly-smooth-stone": {
+   "archivo_wiki": "OddlySmoothStone.png",
+   "nombre": "Oddly Smooth Stone"
+  },
+  "old-coin": {
+   "archivo_wiki": "OldCoin.png",
+   "nombre": "Old Coin"
+  },
+  "omamori": {
+   "archivo_wiki": "Omamori.png",
+   "nombre": "Omamori"
+  },
+  "orange-pellets": {
+   "archivo_wiki": "OrangePellets.png",
+   "nombre": "Orange Pellets"
+  },
+  "orichalcum": {
+   "archivo_wiki": "Orichalcum.png",
+   "nombre": "Orichalcum"
+  },
+  "ornamental-fan": {
+   "archivo_wiki": "OrnamentalFan.png",
+   "nombre": "Ornamental Fan"
+  },
+  "orrery": {
+   "archivo_wiki": "Orrery.png",
+   "nombre": "Orrery"
+  },
+  "pantograph": {
+   "archivo_wiki": "Pantograph.png",
+   "nombre": "Pantograph"
+  },
+  "paper-crane": {
+   "archivo_wiki": "PaperCrane.png",
+   "nombre": "Paper Crane"
+  },
+  "paper-frog": {
+   "archivo_wiki": "PaperFrog.png",
+   "nombre": "Paper Frog"
+  },
+  "peace-pipe": {
+   "archivo_wiki": "PeacePipe.png",
+   "nombre": "Peace Pipe"
+  },
+  "pear": {
+   "archivo_wiki": "Pear.png",
+   "nombre": "Pear"
+  },
+  "pen-nib": {
+   "archivo_wiki": "PenNib.png",
+   "nombre": "Pen Nib"
+  },
+  "philosopher-s-stone": {
+   "archivo_wiki": "PhilosophersStone.png",
+   "nombre": "Philosopher's Stone"
+  },
+  "pocketwatch": {
+   "archivo_wiki": "Pocketwatch.png",
+   "nombre": "Pocketwatch"
+  },
+  "potion-belt": {
+   "archivo_wiki": "PotionBelt.png",
+   "nombre": "Potion Belt"
+  },
+  "prayer-wheel": {
+   "archivo_wiki": "PrayerWheel.png",
+   "nombre": "Prayer Wheel"
+  },
+  "preservedinsect": {
+   "archivo_wiki": "PreservedInsect.png",
+   "nombre": "PreservedInsect"
+  },
+  "prismaticshard": {
+   "archivo_wiki": "PrismaticShard.png",
+   "nombre": "PrismaticShard"
+  },
+  "purewater": {
+   "archivo_wiki": "PureWater.png",
+   "nombre": "PureWater"
+  },
+  "question-card": {
+   "archivo_wiki": "QuestionCard.png",
+   "nombre": "Question Card"
+  },
+  "red-mask": {
+   "archivo_wiki": "RedMask.png",
+   "nombre": "Red Mask"
+  },
+  "red-skull": {
+   "archivo_wiki": "RedSkull.png",
+   "nombre": "Red Skull"
+  },
+  "regal-pillow": {
+   "archivo_wiki": "RegalPillow.png",
+   "nombre": "Regal Pillow"
+  },
+  "ring-of-the-serpent": {
+   "archivo_wiki": "RingoftheSerpent.png",
+   "nombre": "Ring of the Serpent"
+  },
+  "ring-of-the-snake": {
+   "archivo_wiki": "RingoftheSnake.png",
+   "nombre": "Ring of the Snake"
+  },
+  "runic-capacitor": {
+   "archivo_wiki": "RunicCapacitor.png",
+   "nombre": "Runic Capacitor"
+  },
+  "runic-cube": {
+   "archivo_wiki": "RunicCube.png",
+   "nombre": "Runic Cube"
+  },
+  "runic-dome": {
+   "archivo_wiki": "RunicDome.png",
+   "nombre": "Runic Dome"
+  },
+  "runic-pyramid": {
+   "archivo_wiki": "RunicPyramid.png",
+   "nombre": "Runic Pyramid"
+  },
+  "sacredbark": {
+   "archivo_wiki": "SacredBark.png",
+   "nombre": "SacredBark"
+  },
+  "self-forming-clay": {
+   "archivo_wiki": "SelfFormingClay.png",
+   "nombre": "Self Forming Clay"
+  },
+  "shovel": {
+   "archivo_wiki": "Shovel.png",
+   "nombre": "Shovel"
+  },
+  "shuriken": {
+   "archivo_wiki": "Shuriken.png",
+   "nombre": "Shuriken"
+  },
+  "singing-bowl": {
+   "archivo_wiki": "SingingBowl.png",
+   "nombre": "Singing Bowl"
+  },
+  "slaverscollar": {
+   "archivo_wiki": "SlaversCollar.png",
+   "nombre": "SlaversCollar"
+  },
+  "sling": {
+   "archivo_wiki": "Sling.png",
+   "nombre": "Sling"
+  },
+  "smiling-mask": {
+   "archivo_wiki": "SmilingMask.png",
+   "nombre": "Smiling Mask"
+  },
+  "snake-skull": {
+   "archivo_wiki": "SnakeSkull.png",
+   "nombre": "Snake Skull"
+  },
+  "snecko-eye": {
+   "archivo_wiki": "SneckoEye.png",
+   "nombre": "Snecko Eye"
+  },
+  "sozu": {
+   "archivo_wiki": "Sozu.png",
+   "nombre": "Sozu"
+  },
+  "spirit-poop": {
+   "archivo_wiki": "SpiritPoop.png",
+   "nombre": "Spirit Poop"
+  },
+  "ssserpent-head": {
+   "archivo_wiki": "SsserpentHead.png",
+   "nombre": "Ssserpent Head"
+  },
+  "stonecalendar": {
+   "archivo_wiki": "StoneCalendar.png",
+   "nombre": "StoneCalendar"
+  },
+  "strange-spoon": {
+   "archivo_wiki": "StrangeSpoon.png",
+   "nombre": "Strange Spoon"
+  },
+  "strawberry": {
+   "archivo_wiki": "Strawberry.png",
+   "nombre": "Strawberry"
+  },
+  "strikedummy": {
+   "archivo_wiki": "StrikeDummy.png",
+   "nombre": "StrikeDummy"
+  },
+  "sundial": {
+   "archivo_wiki": "Sundial.png",
+   "nombre": "Sundial"
+  },
+  "symbiotic-virus": {
+   "archivo_wiki": "SymbioticVirus.png",
+   "nombre": "Symbiotic Virus"
+  },
+  "teardroplocket": {
+   "archivo_wiki": "TeardropLocket.png",
+   "nombre": "TeardropLocket"
+  },
+  "theabacus": {
+   "archivo_wiki": "TheAbacus.png",
+   "nombre": "TheAbacus"
+  },
+  "thread-and-needle": {
+   "archivo_wiki": "ThreadandNeedle.png",
+   "nombre": "Thread and Needle"
+  },
+  "tingsha": {
+   "archivo_wiki": "Tingsha.png",
+   "nombre": "Tingsha"
+  },
+  "tiny-chest": {
+   "archivo_wiki": "TinyChest.png",
+   "nombre": "Tiny Chest"
+  },
+  "tiny-house": {
+   "archivo_wiki": "TinyHouse.png",
+   "nombre": "Tiny House"
+  },
+  "toolbox": {
+   "archivo_wiki": "Toolbox.png",
+   "nombre": "Toolbox"
+  },
+  "torii": {
+   "archivo_wiki": "Torii.png",
+   "nombre": "Torii"
+  },
+  "tough-bandages": {
+   "archivo_wiki": "ToughBandages.png",
+   "nombre": "Tough Bandages"
+  },
+  "toxic-egg-2": {
+   "archivo_wiki": "ToxicEgg2.png",
+   "nombre": "Toxic Egg 2"
+  },
+  "toy-ornithopter": {
+   "archivo_wiki": "ToyOrnithopter.png",
+   "nombre": "Toy Ornithopter"
+  },
+  "tungstenrod": {
+   "archivo_wiki": "TungstenRod.png",
+   "nombre": "TungstenRod"
+  },
+  "turnip": {
+   "archivo_wiki": "Turnip.png",
+   "nombre": "Turnip"
+  },
+  "twistedfunnel": {
+   "archivo_wiki": "TwistedFunnel.png",
+   "nombre": "TwistedFunnel"
+  },
+  "unceasing-top": {
+   "archivo_wiki": "UnceasingTop.png",
+   "nombre": "Unceasing Top"
+  },
+  "vajra": {
+   "archivo_wiki": "Vajra.png",
+   "nombre": "Vajra"
+  },
+  "velvet-choker": {
+   "archivo_wiki": "VelvetChoker.png",
+   "nombre": "Velvet Choker"
+  },
+  "violetlotus": {
+   "archivo_wiki": "VioletLotus.png",
+   "nombre": "VioletLotus"
+  },
+  "war-paint": {
+   "archivo_wiki": "WarPaint.png",
+   "nombre": "War Paint"
+  },
+  "warpedtongs": {
+   "archivo_wiki": "WarpedTongs.png",
+   "nombre": "WarpedTongs"
+  },
+  "whetstone": {
+   "archivo_wiki": "Whetstone.png",
+   "nombre": "Whetstone"
+  },
+  "white-beast-statue": {
+   "archivo_wiki": "WhiteBeastStatue.png",
+   "nombre": "White Beast Statue"
+  },
+  "wingedgreaves": {
+   "archivo_wiki": "WingedGreaves.png",
+   "nombre": "WingedGreaves"
+  },
+  "wrist-blade": {
+   "archivo_wiki": "WristBlade.png",
+   "nombre": "Wrist Blade"
+  }
+ }
+}

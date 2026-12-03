@@ -93,7 +93,8 @@ try:
         if ((v.every(x => x) && cargadas) || Date.now() - t0 > 12000) {
           const imgs = [...document.querySelectorAll('.card-image, .relic-image')]
                          .map(i => [i.alt, i.complete && i.naturalWidth > 0, i.classList.contains('image-missing')]);
-          fin({predicciones: v, imagenes: imgs, csp: window.__csp});
+          const externos = performance.getEntriesByType('resource').map(e => e.name).filter(u => !u.startsWith(location.origin));
+          fin({predicciones: v, imagenes: imgs, csp: window.__csp, externos: externos});
         } else setTimeout(mirar, 100);
       })();
     """, args=[], scriptTimeout=15000)["value"]

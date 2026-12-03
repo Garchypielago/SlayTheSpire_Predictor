@@ -13,8 +13,8 @@ una app FastAPI que sirve la web y la predicción, con el modelo reentrenado a p
 ```bash
 python3 -m venv .venv && .venv/bin/pip install -r app/requirements.txt -r requirements-dev.txt
 make test             # tests
-make entrenar-test    # baja los datos (~150 MB) y entrena los 4 modelos en /srv/docker/test/spire/modelos
-make publicar-test    # contenedor test-spire → https://spire.test.alejandrogs.dev (solo VPN y casa)
+make publicar-test    # construye la imagen (entrena los 4 modelos dentro la primera vez, ~13 min) y enciende test-spire
+make publicar         # producción: contenedor spire, bajo demanda → https://spire.alejandrogs.dev
 ```
 
 Sin Docker: `SPIRE_MODELOS=<carpeta> .venv/bin/uvicorn --app-dir app spire.main:build --factory` y
@@ -24,7 +24,7 @@ Sin Docker: `SPIRE_MODELOS=<carpeta> .venv/bin/uvicorn --app-dir app spire.main:
 |---|---|
 | Datos y entrenamiento | `app/spire/datos.py`, `app/spire/entrenar.py` (hacen lo mismo que los cuadernos de `Machine_learning/` y `Trainer/`) |
 | API | `app/spire/main.py` (`POST /predict`, `GET /healthz`) y `app/spire/prediccion.py` |
-| Web | `app/web/` (las páginas originales, sin código en línea) |
+| Web | `app/web/` (las páginas originales, sin código en línea; no pide nada fuera: imágenes en `docs/imagenes.md`) |
 | Manejo diario | `docs/operacion.md` · piezas: `docs/piezas.md` · decisiones: `docs/adr/` · plan: `docs/plan-migracion.md` |
 
 ---

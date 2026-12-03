@@ -1,4 +1,4 @@
-"""La web cumple la CSP estricta y no pide nada fuera salvo las imágenes de cartas (Fandom)."""
+"""La web cumple la CSP estricta y no pide nada fuera de este servidor (ni las imágenes: docs/imagenes.md)."""
 import re
 from pathlib import Path
 
@@ -7,7 +7,7 @@ import pytest
 WEB = Path(__file__).resolve().parent.parent / "app" / "web"
 HTML = sorted(WEB.glob("*.html"))
 TEXTO = [p for p in WEB.rglob("*") if p.suffix in {".html", ".css", ".js"} and "vendor" not in p.parts]
-PERMITIDOS = {"static.wikia.nocookie.net"}
+PERMITIDOS: set[str] = set()
 
 
 @pytest.mark.parametrize("pagina", HTML, ids=lambda p: p.name)
@@ -50,3 +50,15 @@ def test_bootstrap_es_el_original():
     import hashlib
     h = base64.b64encode(hashlib.sha384((WEB / "vendor" / "bootstrap-5.1.3.min.css").read_bytes()).digest()).decode()
     assert h == "1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3"
+
+
+def test_imagenes_de_cartas_y_reliquias_son_locales():
+    """Cada imagen de los diccionarios es una ruta local que está en el manifiesto de la descarga."""
+    import json
+    manifiesto = json.loads((WEB.parent.parent / "docs" / "imagenes.json").read_text(encoding="utf-8"))
+    for archivo, tipo in (("characters_dict.js", "cartas"), ("relics_dict.js", "reliquias")):
+        rutas = re.findall(r"""['"]\s*:\s*'(img/[^']+)'""", (WEB / "js" / archivo).read_text(encoding="utf-8"))
+        assert rutas, archivo
+        for r in rutas:
+            m = re.fullmatch(rf"img/{tipo}/([a-z0-9-]+)\.webp", r)
+            assert m and m.group(1) in manifiesto[tipo], r

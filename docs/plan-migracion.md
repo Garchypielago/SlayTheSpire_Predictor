@@ -1,5 +1,8 @@
 # Plan: migrar Slay the Spire Predictor al servidor
 
+> **Histórico.** Hecho el 2026-12-03. Imágenes, modelos y encendido cambiaron después: ver ADR-0002 y
+> `docs/operacion.md` (lo vigente).
+
 > **Para quien lo ejecute:** se hace tarea a tarea, en orden, con los checks `- [ ]`. Cada tarea termina con
 > tests pasando y un commit en la rama `migracion-servidor`. **Nunca push** sin que el usuario lo pida.
 
