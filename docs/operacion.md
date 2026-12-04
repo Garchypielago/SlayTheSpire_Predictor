@@ -13,6 +13,10 @@
 
 Ya no existen `/srv/docker/spire/modelos`, `/srv/docker/test/spire/modelos` ni `~/.cache/spire`.
 
+**Grupo y cómo se publica**: **pesada** (`homelab-ops/estandar/apps.md`, sección 10; confirmado por el usuario el 2026-12-04). Construir entrena
+modelos (~13 min, ~4 GB). Se publica **a mano desde el servidor**: `make test`, `make publicar-test`, probar y
+`make publicar`. GitHub es escaparate y copia: subir a `main` no publica nada.
+
 ## Tareas
 
 ```bash
