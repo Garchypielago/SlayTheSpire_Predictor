@@ -3,7 +3,7 @@
 Demo pública del proyecto del bootcamp (lee también `~/CLAUDE.md` y `~/Repos/homelab-ops/estandar/apps.md`).
 
 - Mapa: `app/spire` (datos, entrenar, prediccion, main), `app/web` (páginas originales), `tests/`, `docs/`.
-- Tests: `make test` antes de cada commit. Pruebas: `make publicar-test` → `spire.test.alejandrogs.dev` (luego `make parar-test`).
+- Comandos: `make` enseña la lista; README «Cómo trabajar». Tests: `make test` antes de cada commit. Pruebas: `make publicar-test` → `spire.test.alejandrogs.dev` (luego `make parar-test`).
 - Producción: `make publicar` → contenedor `spire` (bajo demanda, Sablier) → `https://spire.alejandrogs.dev` (público; la
   CSP la pone Caddy, bloque `http://spire…` del Caddyfile: si cambias la de `main.py`, cambia también esa).
 - **Nada se pide fuera** mientras funciona (ADR-0002), y el contenedor ni puede (red `spire-interna`, sin salida): ni dominios ajenos en `app/web` ni en la CSP. Imágenes en

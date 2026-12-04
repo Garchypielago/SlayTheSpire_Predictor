@@ -8,17 +8,32 @@ una app FastAPI que sirve la web y la predicción, con el modelo reentrenado a p
 
 **Demo: https://spire.alejandrogs.dev**
 
-## Cómo se levanta
+## Cómo trabajar
 
-```bash
-python3 -m venv .venv && .venv/bin/pip install -r app/requirements.txt -r requirements-dev.txt
-make test             # tests
-make publicar-test    # construye la imagen (entrena los 4 modelos dentro la primera vez, ~13 min) y enciende test-spire
-make publicar         # producción: contenedor spire, bajo demanda → https://spire.alejandrogs.dev
-```
+Necesitas: Python 3 y Docker (ya están en el servidor), y Firefox para `make probar-web`. Todo se hace desde
+`~/Repos/spire-predictor`.
 
-Sin Docker: `SPIRE_MODELOS=<carpeta> .venv/bin/uvicorn --app-dir app spire.main:build --factory` y
-`.venv/bin/python -m spire.entrenar --crudos <dir> --modelos <dir>` (con `PYTHONPATH=app`).
+| Quiero… | Escribo | Si va bien verás |
+|---|---|---|
+| Ver todos los comandos | `make` | La lista de comandos |
+| Prepararlo la primera vez | `make instalar` | `✔ Listo` |
+| Probar que todo funciona | `make test` | `✔ Tests en verde` |
+| Revisarlo todo antes de publicar | `make comprobar` | `✔ Todo bien` (construye la imagen: segundos, o ~13 min si toca reentrenar) |
+| Verlo en la web de pruebas (VPN o casa) | `make publicar-test` → https://spire.test.alejandrogs.dev | `✔ Pruebas en marcha`; al acabar, `make parar-test` |
+| Publicarlo | `make publicar` (responde `s`) | `✔ Publicado` |
+| Saber si está encendida o dormida | `make estado` | `spire: Up …` o `Exited …` (dormida, no caída) |
+| Probar la web pública como una persona | `make probar-web` | 8 predicciones, imágenes cargadas, `"csp": []` y `"externos": []` |
+| Ver errores | `make logs` | Las últimas líneas del registro |
+
+Si algo falla:
+- **La web tarda unos segundos la primera vez:** estaba dormida. Es normal.
+- **`make test` dice que no encuentra `.venv`:** ejecuta antes `make instalar`.
+- **«prediction unavailable» en la web:** mira `make logs`; si dice que faltan modelos, `make reentrenar` y `make publicar`.
+- Más casos en `docs/operacion.md`.
+
+Sin Docker (para desarrollar):
+- la app: `SPIRE_MODELOS=<carpeta> .venv/bin/uvicorn --app-dir app spire.main:build --factory`;
+- entrenar: `.venv/bin/python -m spire.entrenar --crudos <dir> --modelos <dir>` (con `PYTHONPATH=app`).
 
 | Qué | Dónde |
 |---|---|
